@@ -1,0 +1,48 @@
+name: Powder-Radar aktualisieren
+
+on:
+  schedule:
+    # GitHub rechnet in UTC: 05–21 UTC = 06–22 Uhr MEZ (Sommerzeit: 07–23 Uhr)
+    - cron: "18 5-21 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: powder-radar
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Abhängigkeiten
+        run: pip install -r requirements.txt
+
+      - name: Daten holen und Seite bauen
+        run: |
+          python src/bergwetter_allgaeu.py \
+            --prev docs/data.json \
+            --out docs/index.html \
+            --json docs/data.json \
+            --no-open
+
+      - name: Änderungen committen
+        run: |
+          git config user.name "powder-radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/index.html docs/data.json
+          if git diff --cached --quiet; then
+            echo "Keine Änderungen."
+          else
+            git commit -m "Lageupdate $(TZ=Europe/Berlin date '+%d.%m.%Y %H:%M')"
+            git push
+          fi

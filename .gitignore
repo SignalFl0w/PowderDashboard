@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+powder_radar.html
+data.json
+!docs/data.json

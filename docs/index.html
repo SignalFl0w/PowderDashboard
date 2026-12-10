@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Powder-Radar Allgäu & Kleinwalsertal</title>
+<meta name="claude:search" content="Lagebericht für Skifahrer und Skitourengeher in Oberstdorf, Kleinwalsertal und den Allgäuer Hörnern. Zeigt Neuschnee, Bergwetter, Lawinengefahr, geöffnete Lifte, einen Powder-Index pro Tag und Skitouren passend zur Lawinenstufe. Aufgebaut wie eine Anschlagtafel an der Talstation.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: nüchterne Lagetafel der Bergbahn, klar wie ein Lawinenbericht
+   IDEA: Anschlagtafel an der Talstation – Tagesstreifen mit Powder-Pegel
+   PICTURE: Tagesleiste mit großen Pegeln, bester Tag hervorgehoben
+   COLOUR: Schneeweiß, Gletscherblau als Fläche, EAWS-Stufenfarben als Signal
+   TYPE/LAYOUT: Barlow Condensed (Bergbahn-Schilder) + Inter; volle Bänder, Tabellen stapeln mobil */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1620);--ink:light-dark(#0d1b26,#eef4f8);--blue:light-dark(#145da0,#3d8fd6);--mist:light-dark(#eaf3fb,#132433);--muted:light-dark(#5b6b78,#9fb2c1);--line:light-dark(#d5e2ec,#223647)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.kind,.meter em,.lvl b{font-family:"Barlow Condensed",sans-serif}
+h2{font-size:32px;line-height:1.05;margin:0 0 14px}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.wrap{max-width:1240px;margin:auto}
+a{color:var(--blue)}small{display:block;color:var(--muted);font-size:13px}.muted{color:var(--muted)}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{text-align:left;vertical-align:top;padding:10px 8px;border-bottom:1px solid var(--line)}th{font-size:13px;color:var(--muted);font-weight:600}.num{text-align:right;white-space:nowrap}
+.chip{display:inline-grid;place-items:center;min-width:28px;height:28px;padding:0 6px;border-radius:6px;background:var(--c);color:#111;font-weight:700;margin-right:8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--muted)}.stack td:empty{display:none}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head><body>
+
+<style>
+.top{background:var(--blue);color:#fff}
+.top h1{font-size:clamp(36px,6vw,64px);line-height:1;margin:6px 0 12px;text-wrap:balance}
+.top p{max-width:68ch;margin:0;font-size:17px}.top small{color:#d6e8f8}
+.lvls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px;margin-top:22px}
+.lvl{display:flex;gap:12px;align-items:center;background:rgba(0,0,0,.22);padding:10px 14px;border-radius:10px}
+.lvl b{font-size:40px;line-height:1;background:var(--c);color:#111;border-radius:8px;padding:2px 12px}
+.lvl span{font-size:14px;line-height:1.3}
+.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:12px}
+.day{border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--bg)}
+.day.best{border:3px solid var(--blue);box-shadow:0 8px 24px rgba(20,93,160,.18)}
+.day header{display:flex;justify-content:space-between;align-items:center;gap:6px}
+.kind{font-size:15px;padding:2px 8px;border-radius:5px;background:var(--mist)}
+.k-powder{background:var(--blue);color:#fff}.k-nachschub{background:#6b7c8a;color:#fff}
+.meter{position:relative;height:120px;margin:12px 0;background:var(--mist);border-radius:8px;overflow:hidden}
+.meter i{position:absolute;inset:auto 0 0 0;background:linear-gradient(#7fb8ea,var(--blue))}
+.meter em{position:absolute;top:6px;left:10px;font-style:normal;font-size:34px;font-weight:800}
+.day dl{display:grid;grid-template-columns:auto 1fr;gap:2px 8px;margin:0;font-size:14px}
+.day dt{color:var(--muted)}.day dd{margin:0;text-align:right;white-space:nowrap}
+.day p{font-size:14px;margin:10px 0 0;color:var(--muted)}
+</style>
+<section class="band top"><div class="wrap">
+  <small>Powder-Radar Allgäu & Kleinwalsertal · Stand 10.12.2026 10:02 · automatisch aktualisiert</small>
+  <h1>Bester Powder-Tag: Sa 12.12.</h1>
+  <p>68 cm frisch, Index 92/100. Lawinenstufen, Lifte und Touren unten – alles automatisch aus den offiziellen Quellen.</p>
+  <div class="lvls"><div class='lvl' style='--c:#ff9900'><b>3</b><span><strong>Allgäuer Hauptkamm</strong><br>Oberstdorf, Nebelhorn, Fellhorn</span></div><div class='lvl' style='--c:#ff9900'><b>3</b><span><strong>Allgäuer Alpen West</strong><br>Kleinwalsertal, Ifen, Widderstein</span></div><div class='lvl' style='--c:#ffff00'><b>2</b><span><strong>Allgäuer Vorberge</strong><br>Hörner, Nagelfluhkette, Hochgrat</span></div><div class='lvl' style='--c:#ff0000'><b>4</b><span><strong>Allgäuer Alpen Ost (Tirol)</strong><br>Tannheimer Seite, Lechtal-Rand</span></div></div>
+</div></section>
+
+<section class="band" id="prognose"><div class="wrap">
+  <h2>Tagesprognose & Powder-Index – Hoher Ifen, 2230 m</h2><p class="muted" style="font-size:14px;margin-top:-6px">Quelle: MET Norway. Neuschnee aus Niederschlag × Temperatur abgeleitet, Sonne aus Bewölkung geschätzt, Wind als Modellmittel (Böen am Grat deutlich stärker).</p>
+  <div class="days">
+<article class="day" id="tag-2026-12-10">
+  <header><b>Do 10.12.</b><span class="kind k-nachschub">Nachschub-Tag</span></header>
+  <div class="meter"><i style="height:72%"></i><em>66</em></div>
+  <dl><dt>Neuschnee</dt><dd>30 cm</dd><dt>48 h frisch</dt><dd>43 cm</dd>
+  <dt>Sonne Berg</dt><dd>0.0 h</dd><dt>Wind Gipfel</dt><dd>SW 15 km/h</dd>
+  <dt>Temp. Berg</dt><dd>-5 / -3 °C</dd><dt>Schneefallgr.</dt><dd>1400 m</dd></dl>
+  
+</article>
+<article class="day" id="tag-2026-12-11">
+  <header><b>Fr 11.12.</b><span class="kind k-nachschub">Nachschub-Tag</span></header>
+  <div class="meter"><i style="height:89%"></i><em>82</em></div>
+  <dl><dt>Neuschnee</dt><dd>36 cm</dd><dt>48 h frisch</dt><dd>76 cm</dd>
+  <dt>Sonne Berg</dt><dd>0.6 h</dd><dt>Wind Gipfel</dt><dd>W 18 km/h</dd>
+  <dt>Temp. Berg</dt><dd>-10 / -4 °C</dd><dt>Schneefallgr.</dt><dd>1200 m</dd></dl>
+  
+</article>
+<article class="day best" id="tag-2026-12-12">
+  <header><b>Sa 12.12.</b><span class="kind k-powder">Powder-Tag</span></header>
+  <div class="meter"><i style="height:100%"></i><em>92</em></div>
+  <dl><dt>Neuschnee</dt><dd>4 cm</dd><dt>48 h frisch</dt><dd>68 cm</dd>
+  <dt>Sonne Berg</dt><dd>4.5 h</dd><dt>Wind Gipfel</dt><dd>SW 14 km/h</dd>
+  <dt>Temp. Berg</dt><dd>-17 / -8 °C</dd><dt>Schneefallgr.</dt><dd>700 m</dd></dl>
+  
+</article>
+<article class="day" id="tag-2026-12-13">
+  <header><b>So 13.12.</b><span class="kind k-nachschub">Nachschub-Tag</span></header>
+  <div class="meter"><i style="height:86%"></i><em>79</em></div>
+  <dl><dt>Neuschnee</dt><dd>17 cm</dd><dt>48 h frisch</dt><dd>48 cm</dd>
+  <dt>Sonne Berg</dt><dd>0.0 h</dd><dt>Wind Gipfel</dt><dd>S 13 km/h</dd>
+  <dt>Temp. Berg</dt><dd>-17 / -4 °C</dd><dt>Schneefallgr.</dt><dd>1300 m</dd></dl>
+  
+</article>
+<article class="day" id="tag-2026-12-14">
+  <header><b>Mo 14.12.</b><span class="kind k-nachschub">Nachschub-Tag</span></header>
+  <div class="meter"><i style="height:83%"></i><em>76</em></div>
+  <dl><dt>Neuschnee</dt><dd>48 cm</dd><dt>48 h frisch</dt><dd>45 cm</dd>
+  <dt>Sonne Berg</dt><dd>0.0 h</dd><dt>Wind Gipfel</dt><dd>W 16 km/h</dd>
+  <dt>Temp. Berg</dt><dd>-6 / -6 °C</dd><dt>Schneefallgr.</dt><dd>1000 m</dd></dl>
+  
+</article>
+<article class="day" id="tag-2026-12-15">
+  <header><b>Di 15.12.</b><span class="kind k-powder">Powder-Tag</span></header>
+  <div class="meter"><i style="height:80%"></i><em>74</em></div>
+  <dl><dt>Neuschnee</dt><dd>2 cm</dd><dt>48 h frisch</dt><dd>66 cm</dd>
+  <dt>Sonne Berg</dt><dd>2.4 h</dd><dt>Wind Gipfel</dt><dd>SW 8 km/h</dd>
+  <dt>Temp. Berg</dt><dd>-6 / 0 °C</dd><dt>Schneefallgr.</dt><dd>1800 m</dd></dl>
+  
+</article></div>
+  <p class="muted" style="font-size:14px">Powder-Index 0–100: Neuschnee der letzten 48 h (40) + Sonne (20) + wenig Wind (15) + Kälte (15) + Bergbahnen (10). „Nachschub-Tag“ = es schneit kräftig, schlechte Sicht, Sprengungen wahrscheinlich.</p>
+</div></section>
+
+<section class="band" id="einschaetzung" style="background:var(--mist)"><div class="wrap">
+  <h2>Einschätzung</h2><ul><li>Bestes Fenster: Sa 12.12. mit Index 92 – 68 cm Neuschnee aus den 48 h davor, ca. 4.5 h Sonne, -8 °C am Gipfel.</li><li>Nachschub-Tage (Do 10.12., Fr 11.12., So 13.12., Mo 14.12.): schlechte Sicht, nach Ende des Schneefalls sind Sprengungen und spätere Öffnungen der oberen Bahnen wahrscheinlich.</li><li>Regen in tieferen Lagen (Do 10.12. bis ~1400 m; Fr 11.12. bis ~1200 m; So 13.12. bis ~1300 m): darunter liegt eine Kruste, Pulver eher weiter oben.</li><li>Höchste Lawinenstufe in der Region: 4 (groß) – Allgäuer Alpen Ost (Tirol).</li><li>In den nächsten 48 h fallen ≥ 30 cm: Für die Tourenauswahl wird die Lawinenstufe vorsorglich um 1 erhöht, bis der neue Bericht (ca. 17 Uhr) da ist.</li><li>Heute mit Betrieb: Fellhorn, Kanzelwand, Söllereck, Ifen.</li></ul>
+</div></section>
+
+<section class="band" id="lifte"><div class="wrap">
+  <h2>Lifte & Pisten (OK-Bergbahnen)</h2><p class="muted" style="font-size:14px;margin-top:-6px">Live, 10.12. 10:02</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Bergbahn</th><th class="num">Lifte</th><th class="num">Pisten</th><th>Geöffnet</th><th>Geschlossen</th><th>Hinweis</th></tr></thead><tbody>
+<tr><td><b>Fellhorn</b><small>geöffnet · 3 km</small></td>
+<td class="num">2/7</td>
+<td class="num">2/20</td>
+<td>Fellhornbahn II, See-Eck Bahn</td><td class="muted">Fellhornbahn I, Fellhorn-Gipfelbahn, Scheidtobel, Möserbahn, Swisscord</td>
+<td></td></tr>
+<tr><td><b>Kanzelwand</b><small>geöffnet · 7,3 km</small></td>
+<td class="num">3/4</td>
+<td class="num">3/7</td>
+<td>Kanzelwandbahn, Zweiländerbahn, Zwerenalpbahn</td><td class="muted">Kesslerlift</td>
+<td></td></tr>
+<tr><td><b>Nebelhorn</b><small>geschlossen · 0 km</small></td>
+<td class="num">0/7</td>
+<td class="num">0/13</td>
+<td>–</td><td class="muted">Nebelhornbahn I, Nebelhornbahn II, Nebelhorn Gipfelbahn, Koblat, Sonngehren, NTC-Wintererlebnispark, Seealp-Lift</td>
+<td></td></tr>
+<tr><td><b>Söllereck</b><small>geöffnet · 5,5 km</small></td>
+<td class="num">5/7</td>
+<td class="num">6/13</td>
+<td>Söllereckbahn, Schrattenwangbahn, Ochsenhöflelift, Söllis Winterwelt 1, Söllis Winterwelt 2</td><td class="muted">Höllwieslift, Wannenköpflelift</td>
+<td></td></tr>
+<tr><td><b>Heuberg</b><small>geschlossen · 0 km</small></td>
+<td class="num">0/9</td>
+<td class="num">0/15</td>
+<td>–</td><td class="muted">Parsennbahn, Skikuli Parsen, Hubertuslift, Heubergbahn, Schlößlelift, Heubergmuldelift, Schöntallift, Doppelsessellift Zaferna, Förderband Schützabühl</td>
+<td>Die Heubergbahn ist nun für Revisionsarbeiten außer Betrieb. Start in die Wintersaison ist am 11. Dezember mit der Parsennbahn geplant.</td></tr>
+<tr><td><b>Ifen</b><small>geöffnet · 1,2 km</small></td>
+<td class="num">1/4</td>
+<td class="num">1/12</td>
+<td>Gaisbühllift</td><td class="muted">Ifen I, Ifen II, Olympiabahn</td>
+<td>Die Ifenbahn ist nun für Revisionsarbeiten außer Betrieb. Start in die Wintersaison ist am 11 Dezember geplant. Der Gaisbühllift, die Gaisbühl-Pisten und Burmis Winterwelt sind im täglichen Skibetrieb. Wir freuen uns auf</td></tr>
+<tr><td><b>Walmendingerhorn</b><small>geschlossen · 0 km</small></td>
+<td class="num">0/5</td>
+<td class="num">0/14</td>
+<td>–</td><td class="muted">Walmendingerhornbahn, Doppelsessellift Walmendingerhorn, Muttelberg, Jedermannlift, Mooslift</td>
+<td>Die Walmendingerhornbahn wird erneuert - die Wiedereröffnung ist am 24. Dezember 2026 geplant!</td></tr></tbody></table></div>
+</div></section>
+
+<section class="band" id="lawine" style="background:var(--mist)"><div class="wrap">
+  <h2>Lawinenlage nach Gebiet</h2><div class="regs">
+<div class="reg"><h3><span class='chip' style='--c:#ff9900'>3</span>Allgäuer Hauptkamm</h3><small>Oberstdorf, Nebelhorn, Fellhorn · gültig Do 10.12.</small>
+<ul><li>Stufe 2 unterhalb Waldgrenze</li><li>Stufe 3 oberhalb Waldgrenze</li>
+<li><b>Triebschnee</b>: O, NO, N, NW oberhalb Waldgrenze</li><li><b>Altschnee</b>: O, NO, N, W, NW oberhalb 1800 m</li>
+</ul></div>
+<div class="reg"><h3><span class='chip' style='--c:#ff9900'>3</span>Allgäuer Alpen West</h3><small>Kleinwalsertal, Ifen, Widderstein · gültig Do 10.12. · Tendenz steigend</small>
+<ul><li>Stufe 2 unterhalb Waldgrenze</li><li>Stufe 3 oberhalb Waldgrenze</li>
+<li><b>Altschnee</b>: O, W, NW, N, NO oberhalb Waldgrenze</li><li><b>Neuschnee</b>: alle oberhalb Waldgrenze</li>
+</ul></div>
+<div class="reg"><h3><span class='chip' style='--c:#ffff00'>2</span>Allgäuer Vorberge</h3><small>Hörner, Nagelfluhkette, Hochgrat · gültig Do 10.12.</small>
+<ul><li>Stufe 1 unterhalb Waldgrenze</li><li>Stufe 2 oberhalb Waldgrenze</li>
+<li><b>Triebschnee</b>: O, NO, N, NW oberhalb Waldgrenze</li>
+</ul></div>
+<div class="reg"><h3><span class='chip' style='--c:#ff0000'>4</span>Allgäuer Alpen Ost (Tirol)</h3><small>Tannheimer Seite, Lechtal-Rand · gültig Do 10.12. · Tendenz gleichbleibend</small>
+<ul><li>Stufe 3 unterhalb Waldgrenze</li><li>Stufe 4 oberhalb Waldgrenze</li>
+<li><b>Altschnee</b>: NO, NW, W, O, N oberhalb Waldgrenze</li><li><b>Neuschnee</b>: alle oberhalb Waldgrenze</li>
+</ul></div></div><style>.regs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px}.reg{background:var(--bg);border-radius:12px;padding:14px;border:1px solid var(--line)}.reg h3{margin:0 0 4px;font-size:18px}.reg ul{margin:8px 0 0;padding-left:18px;font-size:14px}</style>
+  <p class="muted" style="font-size:14px">Offizielle Berichte erscheinen täglich gegen 17 Uhr für den Folgetag. Sie sind maßgeblich, nicht dieser Index.</p>
+</div></section>
+
+<section class="band" id="touren"><div class="wrap">
+  <h2>Skitouren nach Lawinenlage</h2>
+  <style>.ok td:first-child b{color:var(--blue)} .no{opacity:.6}</style>
+  <div class="scroll"><table class="stack"><thead><tr><th>Tour</th><th>Gelände</th><th>Aktuell im Gebiet</th><th>Sinnvoll bis</th><th>Hinweis</th></tr></thead><tbody>
+<tr class="ok"><td><b>Pistentour Söllereck</b><small>Oberstdorf · ca. 400 Hm</small></td>
+<td>Präparierte Piste</td><td><span class='chip' style='--c:#ff9900'>3</span>Allgäuer Hauptkamm</td>
+<td><span class='chip' style='--c:#ccff66'>alle</span><b>passt</b></td>
+<td>Sicherste Option bei hoher Gefahr. Pistentouren-Regeln und Abendsperren beachten.</td></tr>
+<tr class="ok"><td><b>Schwarzwasserhütte (1620 m)</b><small>Kleinwalsertal · ca. 500 Hm</small></td>
+<td>Flacher Talzustieg ab Auenhütte</td><td><span class='chip' style='--c:#ff9900'>3</span>Allgäuer Alpen West</td>
+<td><span class='chip' style='--c:#ff0000'>≤4</span><b>passt</b></td>
+<td>Talroute; Hangfüße und Einzugsgebiete steiler Flanken meiden.</td></tr>
+<tr class="ok"><td><b>Riedberger Horn (1787 m)</b><small>Grasgehren · ca. 350 Hm</small></td>
+<td>Breite, mäßig steile Rücken</td><td><span class='chip' style='--c:#ffff00'>2</span>Allgäuer Vorberge</td>
+<td><span class='chip' style='--c:#ff9900'>≤3</span><b>passt</b></td>
+<td>Einsteiger-Klassiker; Gipfelhang erst nach Setzung.</td></tr>
+<tr class="ok"><td><b>Ofterschwanger &amp; Sigiswanger Horn</b><small>Hörner · ca. 800 Hm</small></td>
+<td>Gerundete Kuppen, viel Wald</td><td><span class='chip' style='--c:#ffff00'>2</span>Allgäuer Vorberge</td>
+<td><span class='chip' style='--c:#ff9900'>≤3</span><b>passt</b></td>
+<td>Gutes Powder-Gelände kurz nach Schneefall, windgeschützt.</td></tr>
+<tr class="ok"><td><b>Bolsterlanger Horn / Weiherkopf</b><small>Hörner · ca. 700 Hm</small></td>
+<td>Grasberge (Flysch)</td><td><span class='chip' style='--c:#ffff00'>2</span>Allgäuer Vorberge</td>
+<td><span class='chip' style='--c:#ff9900'>≤3</span><b>passt</b></td>
+<td>Auf Gras gleitet Schnee: Gleitschneerisse meiden.</td></tr>
+<tr class="no"><td><b>Besler (1679 m)</b><small>Obermaiselstein · ca. 650 Hm</small></td>
+<td>Steiler Gipfelaufbau</td><td><span class='chip' style='--c:#ffff00'>2</span>Allgäuer Vorberge</td>
+<td><span class='chip' style='--c:#ffff00'>≤2</span><b>nicht jetzt</b></td>
+<td>Kurz, aber der Gipfelhang ist steil.</td></tr>
+<tr class="no"><td><b>Hochgrat – Rindalphorn</b><small>Nagelfluhkette · ca. 900 Hm</small></td>
+<td>Nordhänge, teils &gt;35°</td><td><span class='chip' style='--c:#ffff00'>2</span>Allgäuer Vorberge</td>
+<td><span class='chip' style='--c:#ffff00'>≤2</span><b>nicht jetzt</b></td>
+<td>Top-Pulver in den Nordflanken, braucht stabile Lage.</td></tr>
+<tr class="no"><td><b>Hoher Ifen über Gottesacker</b><small>Kleinwalsertal · ca. 1000 Hm</small></td>
+<td>Karstplateau, Steilstufe</td><td><span class='chip' style='--c:#ff9900'>3</span>Allgäuer Alpen West</td>
+<td><span class='chip' style='--c:#ffff00'>≤2</span><b>nicht jetzt</b></td>
+<td>Bei Nebel Orientierung schwierig (Karstlöcher).</td></tr>
+<tr class="no"><td><b>Großer Widderstein (2533 m)</b><small>Baad · ca. 1300 Hm</small></td>
+<td>Hochalpin, steile Rinne</td><td><span class='chip' style='--c:#ff9900'>3</span>Allgäuer Alpen West</td>
+<td><span class='chip' style='--c:#ffff00'>≤2</span><b>nicht jetzt</b></td>
+<td>Für Erfahrene; meist erst im Hochwinter/Frühjahr.</td></tr>
+<tr class="no"><td><b>Großer Daumen via Koblat</b><small>Nebelhorn · ca. 500 Hm</small></td>
+<td>Querungen steiler Hänge</td><td><span class='chip' style='--c:#ff9900'>3</span>Allgäuer Hauptkamm</td>
+<td><span class='chip' style='--c:#ffff00'>≤2</span><b>nicht jetzt</b></td>
+<td>Mit Liftunterstützung, nur bei stabiler Lage.</td></tr></tbody></table></div>
+  <p class="muted" style="font-size:14px">Die Grenzwerte sind eine konservative Faustregel. Immer mit LVS, Schaufel und Sonde gehen, Lagebericht und Gelände vor Ort neu beurteilen.</p>
+</div></section>
+
+<section class="band" style="border-top:1px solid var(--line)"><div class="wrap">
+  <h2>Quellen</h2><ul><li><a href='https://api.met.no/weatherapi/locationforecast/2.0/documentation'>MET Norway Locationforecast</a></li><li><a href='https://lawinenwarndienst.bayern.de'>Lawinenwarndienst Bayern</a></li><li><a href='https://warndienste.cnv.at/dibos/lawine/'>Lawinenwarndienst Vorarlberg</a></li><li><a href='https://lawinen.report'>Euregio Lawinenreport</a></li><li><a href='https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/'>OK-Bergbahnen Anlagen- &amp; Pistenstatus</a></li></ul>
+</div></section>
+</body></html>

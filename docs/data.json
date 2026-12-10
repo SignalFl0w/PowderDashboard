@@ -1,0 +1,688 @@
+{
+ "generated": "10.12.2026 10:02",
+ "mode": "live",
+ "wx_src": "Quelle: MET Norway. Neuschnee aus Niederschlag × Temperatur abgeleitet, Sonne aus Bewölkung geschätzt, Wind als Modellmittel (Böen am Grat deutlich stärker).",
+ "days": [
+  {
+   "date": "2026-12-10",
+   "snow_cm": 30,
+   "precip_mm": 29.8,
+   "tmin": -5,
+   "tmax": -3,
+   "wind_kmh": 15,
+   "wind_dir": "SW",
+   "sun_h": 0.0,
+   "snowline": 1400,
+   "lifts_factor": 0.51
+  },
+  {
+   "date": "2026-12-11",
+   "snow_cm": 36,
+   "precip_mm": 35.9,
+   "tmin": -10,
+   "tmax": -4,
+   "wind_kmh": 18,
+   "wind_dir": "W",
+   "sun_h": 0.6,
+   "snowline": 1200,
+   "lifts_factor": 1.0
+  },
+  {
+   "date": "2026-12-12",
+   "snow_cm": 4,
+   "precip_mm": 4.1,
+   "tmin": -17,
+   "tmax": -8,
+   "wind_kmh": 14,
+   "wind_dir": "SW",
+   "sun_h": 4.5,
+   "snowline": 700,
+   "lifts_factor": 1.0
+  },
+  {
+   "date": "2026-12-13",
+   "snow_cm": 17,
+   "precip_mm": 16.9,
+   "tmin": -17,
+   "tmax": -4,
+   "wind_kmh": 13,
+   "wind_dir": "S",
+   "sun_h": 0.0,
+   "snowline": 1300,
+   "lifts_factor": 1.0
+  },
+  {
+   "date": "2026-12-14",
+   "snow_cm": 48,
+   "precip_mm": 48.4,
+   "tmin": -6,
+   "tmax": -6,
+   "wind_kmh": 16,
+   "wind_dir": "W",
+   "sun_h": 0.0,
+   "snowline": 1000,
+   "lifts_factor": 1.0
+  },
+  {
+   "date": "2026-12-15",
+   "snow_cm": 2,
+   "precip_mm": 2.4,
+   "tmin": -6,
+   "tmax": 0,
+   "wind_kmh": 8,
+   "wind_dir": "SW",
+   "sun_h": 2.4,
+   "snowline": 1800,
+   "lifts_factor": 1.0
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-12-08",
+   "snow_cm": 0
+  },
+  {
+   "date": "2026-12-09",
+   "snow_cm": 28
+  }
+ ],
+ "spots": {
+  "Hoher Ifen": [
+   {
+    "date": "2026-12-10",
+    "snow_cm": 30,
+    "precip_mm": 29.8,
+    "tmin": -5,
+    "tmax": -3,
+    "wind_kmh": 15,
+    "wind_dir": "SW",
+    "sun_h": 0.0,
+    "snowline": 1400,
+    "lifts_factor": 0.51
+   },
+   {
+    "date": "2026-12-11",
+    "snow_cm": 36,
+    "precip_mm": 35.9,
+    "tmin": -10,
+    "tmax": -4,
+    "wind_kmh": 18,
+    "wind_dir": "W",
+    "sun_h": 0.6,
+    "snowline": 1200,
+    "lifts_factor": 1.0
+   },
+   {
+    "date": "2026-12-12",
+    "snow_cm": 4,
+    "precip_mm": 4.1,
+    "tmin": -17,
+    "tmax": -8,
+    "wind_kmh": 14,
+    "wind_dir": "SW",
+    "sun_h": 4.5,
+    "snowline": 700,
+    "lifts_factor": 1.0
+   },
+   {
+    "date": "2026-12-13",
+    "snow_cm": 17,
+    "precip_mm": 16.9,
+    "tmin": -17,
+    "tmax": -4,
+    "wind_kmh": 13,
+    "wind_dir": "S",
+    "sun_h": 0.0,
+    "snowline": 1300,
+    "lifts_factor": 1.0
+   },
+   {
+    "date": "2026-12-14",
+    "snow_cm": 48,
+    "precip_mm": 48.4,
+    "tmin": -6,
+    "tmax": -6,
+    "wind_kmh": 16,
+    "wind_dir": "W",
+    "sun_h": 0.0,
+    "snowline": 1000,
+    "lifts_factor": 1.0
+   },
+   {
+    "date": "2026-12-15",
+    "snow_cm": 2,
+    "precip_mm": 2.4,
+    "tmin": -6,
+    "tmax": 0,
+    "wind_kmh": 8,
+    "wind_dir": "SW",
+    "sun_h": 2.4,
+    "snowline": 1800,
+    "lifts_factor": 1.0
+   },
+   {
+    "date": "2026-12-16",
+    "snow_cm": 0,
+    "precip_mm": 0.0,
+    "tmin": -6,
+    "tmax": 5,
+    "wind_kmh": 5,
+    "wind_dir": "S",
+    "sun_h": 4.3,
+    "snowline": null
+   }
+  ],
+  "Nebelhorn": [
+   {
+    "date": "2026-12-10",
+    "snow_cm": 30,
+    "precip_mm": 29.6,
+    "tmin": -5,
+    "tmax": -3,
+    "wind_kmh": 14,
+    "wind_dir": "SW",
+    "sun_h": 0.0,
+    "snowline": 1500
+   },
+   {
+    "date": "2026-12-11",
+    "snow_cm": 32,
+    "precip_mm": 31.7,
+    "tmin": -10,
+    "tmax": -4,
+    "wind_kmh": 18,
+    "wind_dir": "W",
+    "sun_h": 0.5,
+    "snowline": 1200
+   },
+   {
+    "date": "2026-12-12",
+    "snow_cm": 4,
+    "precip_mm": 4.2,
+    "tmin": -19,
+    "tmax": -8,
+    "wind_kmh": 13,
+    "wind_dir": "SW",
+    "sun_h": 4.2,
+    "snowline": 600
+   },
+   {
+    "date": "2026-12-13",
+    "snow_cm": 15,
+    "precip_mm": 14.7,
+    "tmin": -18,
+    "tmax": -4,
+    "wind_kmh": 12,
+    "wind_dir": "S",
+    "sun_h": 0.0,
+    "snowline": 1300
+   },
+   {
+    "date": "2026-12-14",
+    "snow_cm": 44,
+    "precip_mm": 43.9,
+    "tmin": -6,
+    "tmax": -5,
+    "wind_kmh": 11,
+    "wind_dir": "W",
+    "sun_h": 0.0,
+    "snowline": 1100
+   },
+   {
+    "date": "2026-12-15",
+    "snow_cm": 3,
+    "precip_mm": 3.1,
+    "tmin": -6,
+    "tmax": 0,
+    "wind_kmh": 4,
+    "wind_dir": "S",
+    "sun_h": 2.3,
+    "snowline": 1800
+   },
+   {
+    "date": "2026-12-16",
+    "snow_cm": 0,
+    "precip_mm": 0.0,
+    "tmin": -7,
+    "tmax": 4,
+    "wind_kmh": 4,
+    "wind_dir": "S",
+    "sun_h": 4.7,
+    "snowline": null
+   }
+  ],
+  "Fellhorn": [
+   {
+    "date": "2026-12-10",
+    "snow_cm": 31,
+    "precip_mm": 30.6,
+    "tmin": -3,
+    "tmax": -1,
+    "wind_kmh": 15,
+    "wind_dir": "SW",
+    "sun_h": 0.0,
+    "snowline": 1500
+   },
+   {
+    "date": "2026-12-11",
+    "snow_cm": 35,
+    "precip_mm": 35.1,
+    "tmin": -8,
+    "tmax": -3,
+    "wind_kmh": 18,
+    "wind_dir": "W",
+    "sun_h": 0.6,
+    "snowline": 1200
+   },
+   {
+    "date": "2026-12-12",
+    "snow_cm": 4,
+    "precip_mm": 4.3,
+    "tmin": -18,
+    "tmax": -6,
+    "wind_kmh": 14,
+    "wind_dir": "SW",
+    "sun_h": 4.4,
+    "snowline": 700
+   },
+   {
+    "date": "2026-12-13",
+    "snow_cm": 16,
+    "precip_mm": 16.3,
+    "tmin": -17,
+    "tmax": -2,
+    "wind_kmh": 12,
+    "wind_dir": "S",
+    "sun_h": 0.0,
+    "snowline": 1300
+   },
+   {
+    "date": "2026-12-14",
+    "snow_cm": 46,
+    "precip_mm": 45.6,
+    "tmin": -4,
+    "tmax": -4,
+    "wind_kmh": 13,
+    "wind_dir": "W",
+    "sun_h": 0.0,
+    "snowline": 1000
+   },
+   {
+    "date": "2026-12-15",
+    "snow_cm": 3,
+    "precip_mm": 2.7,
+    "tmin": -6,
+    "tmax": 2,
+    "wind_kmh": 6,
+    "wind_dir": "S",
+    "sun_h": 2.1,
+    "snowline": 1900
+   },
+   {
+    "date": "2026-12-16",
+    "snow_cm": 0,
+    "precip_mm": 0.0,
+    "tmin": -7,
+    "tmax": 6,
+    "wind_kmh": 6,
+    "wind_dir": "S",
+    "sun_h": 4.5,
+    "snowline": null
+   }
+  ],
+  "Riedberger Horn": [
+   {
+    "date": "2026-12-10",
+    "snow_cm": 29,
+    "precip_mm": 29.3,
+    "tmin": -3,
+    "tmax": -1,
+    "wind_kmh": 23,
+    "wind_dir": "SW",
+    "sun_h": 0.0,
+    "snowline": 1300
+   },
+   {
+    "date": "2026-12-11",
+    "snow_cm": 25,
+    "precip_mm": 24.7,
+    "tmin": -8,
+    "tmax": -3,
+    "wind_kmh": 23,
+    "wind_dir": "W",
+    "sun_h": 0.4,
+    "snowline": 1000
+   },
+   {
+    "date": "2026-12-12",
+    "snow_cm": 3,
+    "precip_mm": 2.7,
+    "tmin": -15,
+    "tmax": -5,
+    "wind_kmh": 20,
+    "wind_dir": "W",
+    "sun_h": 3.8,
+    "snowline": 700
+   },
+   {
+    "date": "2026-12-13",
+    "snow_cm": 16,
+    "precip_mm": 15.9,
+    "tmin": -15,
+    "tmax": -1,
+    "wind_kmh": 17,
+    "wind_dir": "S",
+    "sun_h": 0.0,
+    "snowline": 1200
+   },
+   {
+    "date": "2026-12-14",
+    "snow_cm": 46,
+    "precip_mm": 45.5,
+    "tmin": -4,
+    "tmax": -3,
+    "wind_kmh": 17,
+    "wind_dir": "W",
+    "sun_h": 0.0,
+    "snowline": 900
+   },
+   {
+    "date": "2026-12-15",
+    "snow_cm": 3,
+    "precip_mm": 3.2,
+    "tmin": -5,
+    "tmax": 1,
+    "wind_kmh": 10,
+    "wind_dir": "SW",
+    "sun_h": 2.6,
+    "snowline": 1500
+   },
+   {
+    "date": "2026-12-16",
+    "snow_cm": 0,
+    "precip_mm": 0.0,
+    "tmin": -8,
+    "tmax": 6,
+    "wind_kmh": 4,
+    "wind_dir": "S",
+    "sun_h": 4.5,
+    "snowline": null
+   }
+  ]
+ },
+ "regions": {
+  "DE-BY-12": {
+   "name": "Allgäuer Hauptkamm",
+   "area": "Oberstdorf, Nebelhorn, Fellhorn",
+   "level": 3,
+   "low": 2,
+   "valid": "2026-12-10",
+   "ratings": [
+    "Stufe 2 unterhalb Waldgrenze",
+    "Stufe 3 oberhalb Waldgrenze"
+   ],
+   "problems": [
+    {
+     "type": "Triebschnee",
+     "aspects": [
+      "O",
+      "NO",
+      "N",
+      "NW"
+     ],
+     "elev": "oberhalb Waldgrenze"
+    },
+    {
+     "type": "Altschnee",
+     "aspects": [
+      "O",
+      "NO",
+      "N",
+      "W",
+      "NW"
+     ],
+     "elev": "oberhalb 1800 m"
+    }
+   ],
+   "tendency": ""
+  },
+  "AT-08-02": {
+   "name": "Allgäuer Alpen West",
+   "area": "Kleinwalsertal, Ifen, Widderstein",
+   "level": 3,
+   "low": 2,
+   "valid": "2026-12-10",
+   "ratings": [
+    "Stufe 2 unterhalb Waldgrenze",
+    "Stufe 3 oberhalb Waldgrenze"
+   ],
+   "problems": [
+    {
+     "type": "Altschnee",
+     "aspects": [
+      "O",
+      "W",
+      "NW",
+      "N",
+      "NO"
+     ],
+     "elev": "oberhalb Waldgrenze"
+    },
+    {
+     "type": "Neuschnee",
+     "aspects": [
+      "alle"
+     ],
+     "elev": "oberhalb Waldgrenze"
+    }
+   ],
+   "tendency": "steigend"
+  },
+  "DE-BY-11": {
+   "name": "Allgäuer Vorberge",
+   "area": "Hörner, Nagelfluhkette, Hochgrat",
+   "level": 2,
+   "low": 1,
+   "valid": "2026-12-10",
+   "ratings": [
+    "Stufe 1 unterhalb Waldgrenze",
+    "Stufe 2 oberhalb Waldgrenze"
+   ],
+   "problems": [
+    {
+     "type": "Triebschnee",
+     "aspects": [
+      "O",
+      "NO",
+      "N",
+      "NW"
+     ],
+     "elev": "oberhalb Waldgrenze"
+    }
+   ],
+   "tendency": ""
+  },
+  "AT-07-01": {
+   "name": "Allgäuer Alpen Ost (Tirol)",
+   "area": "Tannheimer Seite, Lechtal-Rand",
+   "level": 4,
+   "low": 3,
+   "valid": "2026-12-10",
+   "ratings": [
+    "Stufe 3 unterhalb Waldgrenze",
+    "Stufe 4 oberhalb Waldgrenze"
+   ],
+   "problems": [
+    {
+     "type": "Altschnee",
+     "aspects": [
+      "NO",
+      "NW",
+      "W",
+      "O",
+      "N"
+     ],
+     "elev": "oberhalb Waldgrenze"
+    },
+    {
+     "type": "Neuschnee",
+     "aspects": [
+      "alle"
+     ],
+     "elev": "oberhalb Waldgrenze"
+    }
+   ],
+   "tendency": "gleichbleibend"
+  }
+ },
+ "resorts": [
+  {
+   "name": "Fellhorn",
+   "status": "geöffnet",
+   "km": "3 km",
+   "note": "",
+   "open": [
+    "Fellhornbahn II",
+    "See-Eck Bahn"
+   ],
+   "closed": [
+    "Fellhornbahn I",
+    "Fellhorn-Gipfelbahn",
+    "Scheidtobel",
+    "Möserbahn",
+    "Swisscord"
+   ],
+   "pistes_open": 2,
+   "pistes_total": 20
+  },
+  {
+   "name": "Kanzelwand",
+   "status": "geöffnet",
+   "km": "7,3 km",
+   "note": "",
+   "open": [
+    "Kanzelwandbahn",
+    "Zweiländerbahn",
+    "Zwerenalpbahn"
+   ],
+   "closed": [
+    "Kesslerlift"
+   ],
+   "pistes_open": 3,
+   "pistes_total": 7
+  },
+  {
+   "name": "Nebelhorn",
+   "status": "geschlossen",
+   "km": "0 km",
+   "note": "",
+   "open": [],
+   "closed": [
+    "Nebelhornbahn I",
+    "Nebelhornbahn II",
+    "Nebelhorn Gipfelbahn",
+    "Koblat",
+    "Sonngehren",
+    "NTC-Wintererlebnispark",
+    "Seealp-Lift"
+   ],
+   "pistes_open": 0,
+   "pistes_total": 13
+  },
+  {
+   "name": "Söllereck",
+   "status": "geöffnet",
+   "km": "5,5 km",
+   "note": "",
+   "open": [
+    "Söllereckbahn",
+    "Schrattenwangbahn",
+    "Ochsenhöflelift",
+    "Söllis Winterwelt 1",
+    "Söllis Winterwelt 2"
+   ],
+   "closed": [
+    "Höllwieslift",
+    "Wannenköpflelift"
+   ],
+   "pistes_open": 6,
+   "pistes_total": 13
+  },
+  {
+   "name": "Heuberg",
+   "status": "geschlossen",
+   "km": "0 km",
+   "note": "Die Heubergbahn ist nun für Revisionsarbeiten außer Betrieb. Start in die Wintersaison ist am 11. Dezember mit der Parsennbahn geplant.",
+   "open": [],
+   "closed": [
+    "Parsennbahn",
+    "Skikuli Parsen",
+    "Hubertuslift",
+    "Heubergbahn",
+    "Schlößlelift",
+    "Heubergmuldelift",
+    "Schöntallift",
+    "Doppelsessellift Zaferna",
+    "Förderband Schützabühl"
+   ],
+   "pistes_open": 0,
+   "pistes_total": 15
+  },
+  {
+   "name": "Ifen",
+   "status": "geöffnet",
+   "km": "1,2 km",
+   "note": "Die Ifenbahn ist nun für Revisionsarbeiten außer Betrieb. Start in die Wintersaison ist am 11 Dezember geplant. Der Gaisbühllift, die Gaisbühl-Pisten und Burmis Winterwelt sind im täglichen Skibetrieb. Wir freuen uns auf",
+   "open": [
+    "Gaisbühllift"
+   ],
+   "closed": [
+    "Ifen I",
+    "Ifen II",
+    "Olympiabahn"
+   ],
+   "pistes_open": 1,
+   "pistes_total": 12
+  },
+  {
+   "name": "Walmendingerhorn",
+   "status": "geschlossen",
+   "km": "0 km",
+   "note": "Die Walmendingerhornbahn wird erneuert - die Wiedereröffnung ist am 24. Dezember 2026 geplant!",
+   "open": [],
+   "closed": [
+    "Walmendingerhornbahn",
+    "Doppelsessellift Walmendingerhorn",
+    "Muttelberg",
+    "Jedermannlift",
+    "Mooslift"
+   ],
+   "pistes_open": 0,
+   "pistes_total": 14
+  }
+ ],
+ "lift_stand": "Live, 10.12. 10:02",
+ "warnings": [],
+ "sources": [
+  [
+   "MET Norway Locationforecast",
+   "https://api.met.no/weatherapi/locationforecast/2.0/documentation"
+  ],
+  [
+   "Lawinenwarndienst Bayern",
+   "https://lawinenwarndienst.bayern.de"
+  ],
+  [
+   "Lawinenwarndienst Vorarlberg",
+   "https://warndienste.cnv.at/dibos/lawine/"
+  ],
+  [
+   "Euregio Lawinenreport",
+   "https://lawinen.report"
+  ],
+  [
+   "OK-Bergbahnen Anlagen- & Pistenstatus",
+   "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/"
+  ]
+ ]
+}
