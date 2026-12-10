@@ -1,19 +1,19 @@
 {
- "generated": "10.12.2026 16:07",
+ "generated": "10.12.2026 17:55",
  "mode": "live",
  "wx_src": "Quelle: MET Norway. Neuschnee aus Niederschlag × Temperatur abgeleitet, Sonne aus Bewölkung geschätzt, Wind als Modellmittel (Böen am Grat deutlich stärker).",
  "days": [
   {
    "date": "2026-12-10",
-   "snow_cm": 20,
-   "precip_mm": 19.8,
+   "snow_cm": 18,
+   "precip_mm": 18.1,
    "tmin": -4,
    "tmax": -4,
    "wind_kmh": 16,
    "wind_dir": "SW",
    "sun_h": 0.0,
    "snowline": 1300,
-   "lifts_factor": 0.65
+   "lifts_factor": 0.7
   },
   {
    "date": "2026-12-11",
@@ -90,15 +90,15 @@
   "Hoher Ifen": [
    {
     "date": "2026-12-10",
-    "snow_cm": 20,
-    "precip_mm": 19.8,
+    "snow_cm": 18,
+    "precip_mm": 18.1,
     "tmin": -4,
     "tmax": -4,
     "wind_kmh": 16,
     "wind_dir": "SW",
     "sun_h": 0.0,
     "snowline": 1300,
-    "lifts_factor": 0.65
+    "lifts_factor": 0.7
    },
    {
     "date": "2026-12-11",
@@ -175,8 +175,8 @@
   "Nebelhorn": [
    {
     "date": "2026-12-10",
-    "snow_cm": 22,
-    "precip_mm": 21.6,
+    "snow_cm": 20,
+    "precip_mm": 20.0,
     "tmin": -4,
     "tmax": -4,
     "wind_kmh": 14,
@@ -254,8 +254,8 @@
   "Fellhorn": [
    {
     "date": "2026-12-10",
-    "snow_cm": 21,
-    "precip_mm": 21.4,
+    "snow_cm": 20,
+    "precip_mm": 19.7,
     "tmin": -3,
     "tmax": -2,
     "wind_kmh": 16,
@@ -333,14 +333,14 @@
   "Riedberger Horn": [
    {
     "date": "2026-12-10",
-    "snow_cm": 19,
-    "precip_mm": 19.4,
+    "snow_cm": 18,
+    "precip_mm": 17.5,
     "tmin": -3,
-    "tmax": -1,
+    "tmax": -2,
     "wind_kmh": 22,
     "wind_dir": "SW",
     "sun_h": 0.0,
-    "snowline": 1300
+    "snowline": 1200
    },
    {
     "date": "2026-12-11",
@@ -414,23 +414,20 @@
   "DE-BY-12": {
    "name": "Allgäuer Hauptkamm",
    "area": "Oberstdorf, Nebelhorn, Fellhorn",
-   "level": 3,
-   "low": 2,
-   "valid": "2026-12-10",
+   "level": 4,
+   "low": 3,
+   "valid": "2026-12-11",
    "ratings": [
-    "Stufe 2 unterhalb Waldgrenze",
-    "Stufe 3 oberhalb Waldgrenze"
+    "Stufe 3 unterhalb 1600 m",
+    "Stufe 4 oberhalb 1600 m"
    ],
    "problems": [
     {
-     "type": "Triebschnee",
+     "type": "Neuschnee",
      "aspects": [
-      "NO",
-      "N",
-      "O",
-      "NW"
+      "alle"
      ],
-     "elev": "oberhalb Waldgrenze"
+     "elev": "oberhalb 1600 m"
     },
     {
      "type": "Altschnee",
@@ -442,6 +439,13 @@
       "NW"
      ],
      "elev": "oberhalb 1800 m"
+    },
+    {
+     "type": "Gleitschnee",
+     "aspects": [
+      "alle"
+     ],
+     "elev": "unterhalb 2000 m"
     }
    ],
    "tendency": ""
@@ -449,22 +453,22 @@
   "AT-08-02": {
    "name": "Allgäuer Alpen West",
    "area": "Kleinwalsertal, Ifen, Widderstein",
-   "level": 3,
-   "low": 2,
-   "valid": "2026-12-10",
+   "level": 4,
+   "low": 3,
+   "valid": "2026-12-11",
    "ratings": [
-    "Stufe 2 unterhalb Waldgrenze",
-    "Stufe 3 oberhalb Waldgrenze"
+    "Stufe 3 unterhalb Waldgrenze",
+    "Stufe 4 oberhalb Waldgrenze"
    ],
    "problems": [
     {
      "type": "Altschnee",
      "aspects": [
-      "O",
-      "W",
+      "NO",
       "NW",
       "N",
-      "NO"
+      "O",
+      "W"
      ],
      "elev": "oberhalb Waldgrenze"
     },
@@ -476,28 +480,32 @@
      "elev": "oberhalb Waldgrenze"
     }
    ],
-   "tendency": "steigend"
+   "tendency": "gleichbleibend"
   },
   "DE-BY-11": {
    "name": "Allgäuer Vorberge",
    "area": "Hörner, Nagelfluhkette, Hochgrat",
-   "level": 2,
-   "low": 1,
-   "valid": "2026-12-10",
+   "level": 3,
+   "low": 2,
+   "valid": "2026-12-11",
    "ratings": [
-    "Stufe 1 unterhalb Waldgrenze",
-    "Stufe 2 oberhalb Waldgrenze"
+    "Stufe 2 unterhalb 1600 m",
+    "Stufe 3 oberhalb 1600 m"
    ],
    "problems": [
     {
-     "type": "Triebschnee",
+     "type": "Neuschnee",
      "aspects": [
-      "NO",
-      "N",
-      "O",
-      "NW"
+      "alle"
      ],
-     "elev": "oberhalb Waldgrenze"
+     "elev": "oberhalb 1600 m"
+    },
+    {
+     "type": "Gleitschnee",
+     "aspects": [
+      "alle"
+     ],
+     "elev": ""
     }
    ],
    "tendency": ""
@@ -507,7 +515,7 @@
    "area": "Tannheimer Seite, Lechtal-Rand",
    "level": 4,
    "low": 3,
-   "valid": "2026-12-10",
+   "valid": "2026-12-11",
    "ratings": [
     "Stufe 3 unterhalb Waldgrenze",
     "Stufe 4 oberhalb Waldgrenze"
@@ -610,14 +618,14 @@
   },
   {
    "name": "Heuberg",
-   "status": "geschlossen",
-   "km": "0 km",
-   "note": "Die Heubergbahn ist nun für Revisionsarbeiten außer Betrieb. Start in die Wintersaison ist am 11. Dezember mit der Parsennbahn geplant.",
+   "status": "geöffnet",
+   "km": "3,6 km",
+   "note": "Die Parsennbahn ist im täglichen Winterbetrieb. Die Heubergbahn startet am 18. Dezember in die Wintersaison. Wir freuen uns auf Euren Besuch.",
    "open": [
-    "Parsennbahn"
+    "Parsennbahn",
+    "Skikuli Parsenn"
    ],
    "closed": [
-    "Skikuli Parsenn",
     "Hubertuslift",
     "Heubergbahn",
     "Schlößlelift",
@@ -626,14 +634,14 @@
     "Doppelsessellift Zaferna",
     "Förderband Schützabühl"
    ],
-   "pistes_open": 0,
+   "pistes_open": 1,
    "pistes_total": 15
   },
   {
    "name": "Ifen",
    "status": "geöffnet",
    "km": "8,8 km",
-   "note": "Die Ifenbahn ist im täglichen Winterbetrieb,  der Gaisbühllift, die Gaisbühl-Pisten und Burmis Winterwelt ebenfalls. Wir freuen uns auf deinen Besuch.",
+   "note": "Die Ifenbahn, der Gaisbühllift sowie Burmis Winterwelt sind im täglichen Winterbetrieb. Die geöffneten Pisten sind sehr gut befahrbar. Unser Bergrestaurant Tafel & Zunder verwöhnt Euch mit vielen köstlichen Spezialitäten",
    "open": [
     "Ifen I",
     "Ifen II",
@@ -662,7 +670,7 @@
    "pistes_total": 14
   }
  ],
- "lift_stand": "Live, 10.12. 16:07",
+ "lift_stand": "Live, 10.12. 17:55",
  "warnings": [],
  "sources": [
   [
