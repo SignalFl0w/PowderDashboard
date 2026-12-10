@@ -1,13 +1,13 @@
 {
- "generated": "10.12.2026 10:12",
+ "generated": "10.12.2026 11:58",
  "mode": "live",
  "wx_src": "Quelle: MET Norway. Neuschnee aus Niederschlag × Temperatur abgeleitet, Sonne aus Bewölkung geschätzt, Wind als Modellmittel (Böen am Grat deutlich stärker).",
  "days": [
   {
    "date": "2026-12-10",
-   "snow_cm": 30,
-   "precip_mm": 29.8,
-   "tmin": -5,
+   "snow_cm": 27,
+   "precip_mm": 27.3,
+   "tmin": -4,
    "tmax": -3,
    "wind_kmh": 15,
    "wind_dir": "SW",
@@ -90,9 +90,9 @@
   "Hoher Ifen": [
    {
     "date": "2026-12-10",
-    "snow_cm": 30,
-    "precip_mm": 29.8,
-    "tmin": -5,
+    "snow_cm": 27,
+    "precip_mm": 27.3,
+    "tmin": -4,
     "tmax": -3,
     "wind_kmh": 15,
     "wind_dir": "SW",
@@ -175,9 +175,9 @@
   "Nebelhorn": [
    {
     "date": "2026-12-10",
-    "snow_cm": 30,
-    "precip_mm": 29.6,
-    "tmin": -5,
+    "snow_cm": 28,
+    "precip_mm": 28.1,
+    "tmin": -4,
     "tmax": -3,
     "wind_kmh": 14,
     "wind_dir": "SW",
@@ -254,8 +254,8 @@
   "Fellhorn": [
    {
     "date": "2026-12-10",
-    "snow_cm": 31,
-    "precip_mm": 30.6,
+    "snow_cm": 29,
+    "precip_mm": 28.5,
     "tmin": -3,
     "tmax": -1,
     "wind_kmh": 15,
@@ -333,8 +333,8 @@
   "Riedberger Horn": [
    {
     "date": "2026-12-10",
-    "snow_cm": 29,
-    "precip_mm": 29.3,
+    "snow_cm": 27,
+    "precip_mm": 27.1,
     "tmin": -3,
     "tmax": -1,
     "wind_kmh": 23,
@@ -661,7 +661,7 @@
    "pistes_total": 14
   }
  ],
- "lift_stand": "Live, 10.12. 10:12",
+ "lift_stand": "Live, 10.12. 11:58",
  "warnings": [],
  "sources": [
   [
