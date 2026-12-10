@@ -1,29 +1,29 @@
 {
- "generated": "10.12.2026 13:50",
+ "generated": "10.12.2026 16:07",
  "mode": "live",
  "wx_src": "Quelle: MET Norway. Neuschnee aus Niederschlag × Temperatur abgeleitet, Sonne aus Bewölkung geschätzt, Wind als Modellmittel (Böen am Grat deutlich stärker).",
  "days": [
   {
    "date": "2026-12-10",
-   "snow_cm": 26,
-   "precip_mm": 26.4,
+   "snow_cm": 20,
+   "precip_mm": 19.8,
    "tmin": -4,
-   "tmax": -3,
-   "wind_kmh": 15,
+   "tmax": -4,
+   "wind_kmh": 16,
    "wind_dir": "SW",
    "sun_h": 0.0,
-   "snowline": 1400,
-   "lifts_factor": 0.51
+   "snowline": 1300,
+   "lifts_factor": 0.65
   },
   {
    "date": "2026-12-11",
    "snow_cm": 36,
-   "precip_mm": 35.9,
+   "precip_mm": 35.5,
    "tmin": -10,
    "tmax": -4,
-   "wind_kmh": 18,
+   "wind_kmh": 21,
    "wind_dir": "W",
-   "sun_h": 0.6,
+   "sun_h": 0.5,
    "snowline": 1200,
    "lifts_factor": 1.0
   },
@@ -33,17 +33,17 @@
    "precip_mm": 4.1,
    "tmin": -17,
    "tmax": -8,
-   "wind_kmh": 14,
+   "wind_kmh": 16,
    "wind_dir": "SW",
-   "sun_h": 4.5,
+   "sun_h": 4.0,
    "snowline": 700,
    "lifts_factor": 1.0
   },
   {
    "date": "2026-12-13",
    "snow_cm": 13,
-   "precip_mm": 13.4,
-   "tmin": -17,
+   "precip_mm": 13.2,
+   "tmin": -18,
    "tmax": -3,
    "wind_kmh": 19,
    "wind_dir": "S",
@@ -90,25 +90,25 @@
   "Hoher Ifen": [
    {
     "date": "2026-12-10",
-    "snow_cm": 26,
-    "precip_mm": 26.4,
+    "snow_cm": 20,
+    "precip_mm": 19.8,
     "tmin": -4,
-    "tmax": -3,
-    "wind_kmh": 15,
+    "tmax": -4,
+    "wind_kmh": 16,
     "wind_dir": "SW",
     "sun_h": 0.0,
-    "snowline": 1400,
-    "lifts_factor": 0.51
+    "snowline": 1300,
+    "lifts_factor": 0.65
    },
    {
     "date": "2026-12-11",
     "snow_cm": 36,
-    "precip_mm": 35.9,
+    "precip_mm": 35.5,
     "tmin": -10,
     "tmax": -4,
-    "wind_kmh": 18,
+    "wind_kmh": 21,
     "wind_dir": "W",
-    "sun_h": 0.6,
+    "sun_h": 0.5,
     "snowline": 1200,
     "lifts_factor": 1.0
    },
@@ -118,17 +118,17 @@
     "precip_mm": 4.1,
     "tmin": -17,
     "tmax": -8,
-    "wind_kmh": 14,
+    "wind_kmh": 16,
     "wind_dir": "SW",
-    "sun_h": 4.5,
+    "sun_h": 4.0,
     "snowline": 700,
     "lifts_factor": 1.0
    },
    {
     "date": "2026-12-13",
     "snow_cm": 13,
-    "precip_mm": 13.4,
-    "tmin": -17,
+    "precip_mm": 13.2,
+    "tmin": -18,
     "tmax": -3,
     "wind_kmh": 19,
     "wind_dir": "S",
@@ -175,41 +175,41 @@
   "Nebelhorn": [
    {
     "date": "2026-12-10",
-    "snow_cm": 27,
-    "precip_mm": 27.4,
+    "snow_cm": 22,
+    "precip_mm": 21.6,
     "tmin": -4,
-    "tmax": -3,
+    "tmax": -4,
     "wind_kmh": 14,
     "wind_dir": "SW",
     "sun_h": 0.0,
-    "snowline": 1500
+    "snowline": 1300
    },
    {
     "date": "2026-12-11",
     "snow_cm": 32,
-    "precip_mm": 31.7,
+    "precip_mm": 32.0,
     "tmin": -10,
     "tmax": -4,
     "wind_kmh": 18,
     "wind_dir": "W",
-    "sun_h": 0.5,
+    "sun_h": 0.7,
     "snowline": 1200
    },
    {
     "date": "2026-12-12",
-    "snow_cm": 4,
-    "precip_mm": 4.2,
-    "tmin": -19,
+    "snow_cm": 3,
+    "precip_mm": 3.1,
+    "tmin": -18,
     "tmax": -8,
-    "wind_kmh": 13,
+    "wind_kmh": 14,
     "wind_dir": "SW",
-    "sun_h": 4.2,
+    "sun_h": 3.9,
     "snowline": 600
    },
    {
     "date": "2026-12-13",
     "snow_cm": 12,
-    "precip_mm": 11.9,
+    "precip_mm": 11.8,
     "tmin": -18,
     "tmax": -3,
     "wind_kmh": 12,
@@ -254,42 +254,42 @@
   "Fellhorn": [
    {
     "date": "2026-12-10",
-    "snow_cm": 28,
-    "precip_mm": 27.7,
+    "snow_cm": 21,
+    "precip_mm": 21.4,
     "tmin": -3,
-    "tmax": -1,
-    "wind_kmh": 15,
+    "tmax": -2,
+    "wind_kmh": 16,
     "wind_dir": "SW",
     "sun_h": 0.0,
-    "snowline": 1500
+    "snowline": 1300
    },
    {
     "date": "2026-12-11",
     "snow_cm": 35,
-    "precip_mm": 35.1,
+    "precip_mm": 35.4,
     "tmin": -8,
     "tmax": -3,
-    "wind_kmh": 18,
+    "wind_kmh": 19,
     "wind_dir": "W",
     "sun_h": 0.6,
     "snowline": 1200
    },
    {
     "date": "2026-12-12",
-    "snow_cm": 4,
-    "precip_mm": 4.3,
-    "tmin": -18,
+    "snow_cm": 3,
+    "precip_mm": 3.4,
+    "tmin": -17,
     "tmax": -6,
-    "wind_kmh": 14,
+    "wind_kmh": 16,
     "wind_dir": "SW",
-    "sun_h": 4.4,
+    "sun_h": 4.0,
     "snowline": 700
    },
    {
     "date": "2026-12-13",
     "snow_cm": 13,
-    "precip_mm": 13.2,
-    "tmin": -17,
+    "precip_mm": 13.1,
+    "tmin": -18,
     "tmax": -2,
     "wind_kmh": 16,
     "wind_dir": "S",
@@ -333,45 +333,45 @@
   "Riedberger Horn": [
    {
     "date": "2026-12-10",
-    "snow_cm": 26,
-    "precip_mm": 25.8,
+    "snow_cm": 19,
+    "precip_mm": 19.4,
     "tmin": -3,
     "tmax": -1,
-    "wind_kmh": 23,
+    "wind_kmh": 22,
     "wind_dir": "SW",
     "sun_h": 0.0,
     "snowline": 1300
    },
    {
     "date": "2026-12-11",
-    "snow_cm": 25,
-    "precip_mm": 24.7,
+    "snow_cm": 26,
+    "precip_mm": 26.0,
     "tmin": -8,
     "tmax": -3,
-    "wind_kmh": 23,
+    "wind_kmh": 26,
     "wind_dir": "W",
-    "sun_h": 0.4,
+    "sun_h": 1.6,
     "snowline": 1000
    },
    {
     "date": "2026-12-12",
-    "snow_cm": 3,
-    "precip_mm": 2.7,
-    "tmin": -15,
+    "snow_cm": 4,
+    "precip_mm": 3.5,
+    "tmin": -14,
     "tmax": -5,
     "wind_kmh": 20,
     "wind_dir": "W",
-    "sun_h": 3.8,
-    "snowline": 700
+    "sun_h": 3.7,
+    "snowline": 600
    },
    {
     "date": "2026-12-13",
     "snow_cm": 11,
-    "precip_mm": 11.4,
-    "tmin": -15,
+    "precip_mm": 11.3,
+    "tmin": -14,
     "tmax": -2,
     "wind_kmh": 22,
-    "wind_dir": "SW",
+    "wind_dir": "S",
     "sun_h": 1.2,
     "snowline": 1200
    },
@@ -613,9 +613,10 @@
    "status": "geschlossen",
    "km": "0 km",
    "note": "Die Heubergbahn ist nun für Revisionsarbeiten außer Betrieb. Start in die Wintersaison ist am 11. Dezember mit der Parsennbahn geplant.",
-   "open": [],
+   "open": [
+    "Parsennbahn"
+   ],
    "closed": [
-    "Parsennbahn",
     "Skikuli Parsenn",
     "Hubertuslift",
     "Heubergbahn",
@@ -631,17 +632,17 @@
   {
    "name": "Ifen",
    "status": "geöffnet",
-   "km": "1,2 km",
-   "note": "Die Ifenbahn ist nun für Revisionsarbeiten außer Betrieb. Start in die Wintersaison ist am 11 Dezember geplant. Der Gaisbühllift, die Gaisbühl-Pisten und Burmis Winterwelt sind im täglichen Skibetrieb. Wir freuen uns auf",
+   "km": "8,8 km",
+   "note": "Die Ifenbahn ist im täglichen Winterbetrieb,  der Gaisbühllift, die Gaisbühl-Pisten und Burmis Winterwelt ebenfalls. Wir freuen uns auf deinen Besuch.",
    "open": [
+    "Ifen I",
+    "Ifen II",
     "Gaisbühllift"
    ],
    "closed": [
-    "Ifen I",
-    "Ifen II",
     "Olympiabahn"
    ],
-   "pistes_open": 1,
+   "pistes_open": 5,
    "pistes_total": 12
   },
   {
@@ -661,7 +662,7 @@
    "pistes_total": 14
   }
  ],
- "lift_stand": "Live, 10.12. 13:50",
+ "lift_stand": "Live, 10.12. 16:07",
  "warnings": [],
  "sources": [
   [
