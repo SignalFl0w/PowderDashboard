@@ -1,19 +1,19 @@
 {
- "generated": "11.12.2026 10:12",
+ "generated": "11.12.2026 11:57",
  "mode": "live",
  "wx_src": "Quelle: MET Norway. Neuschnee aus Niederschlag × Temperatur abgeleitet, Sonne aus Bewölkung geschätzt, Wind als Modellmittel (Böen am Grat deutlich stärker).",
  "days": [
   {
    "date": "2026-12-11",
-   "snow_cm": 14,
-   "precip_mm": 14.4,
+   "snow_cm": 10,
+   "precip_mm": 10.4,
    "tmin": -10,
    "tmax": -6,
-   "wind_kmh": 18,
+   "wind_kmh": 17,
    "wind_dir": "NW",
    "sun_h": 1.0,
    "snowline": 900,
-   "lifts_factor": 0.56
+   "lifts_factor": 0.52
   },
   {
    "date": "2026-12-12",
@@ -90,15 +90,15 @@
   "Hoher Ifen": [
    {
     "date": "2026-12-11",
-    "snow_cm": 14,
-    "precip_mm": 14.4,
+    "snow_cm": 10,
+    "precip_mm": 10.4,
     "tmin": -10,
     "tmax": -6,
-    "wind_kmh": 18,
+    "wind_kmh": 17,
     "wind_dir": "NW",
     "sun_h": 1.0,
     "snowline": 900,
-    "lifts_factor": 0.56
+    "lifts_factor": 0.52
    },
    {
     "date": "2026-12-12",
@@ -175,14 +175,14 @@
   "Nebelhorn": [
    {
     "date": "2026-12-11",
-    "snow_cm": 12,
-    "precip_mm": 12.4,
+    "snow_cm": 8,
+    "precip_mm": 8.4,
     "tmin": -10,
     "tmax": -6,
     "wind_kmh": 16,
     "wind_dir": "NW",
     "sun_h": 0.9,
-    "snowline": 1000
+    "snowline": 900
    },
    {
     "date": "2026-12-12",
@@ -254,14 +254,14 @@
   "Fellhorn": [
    {
     "date": "2026-12-11",
-    "snow_cm": 13,
-    "precip_mm": 13.3,
+    "snow_cm": 9,
+    "precip_mm": 9.3,
     "tmin": -8,
-    "tmax": -4,
+    "tmax": -5,
     "wind_kmh": 17,
     "wind_dir": "NW",
     "sun_h": 0.9,
-    "snowline": 1000
+    "snowline": 900
    },
    {
     "date": "2026-12-12",
@@ -333,14 +333,14 @@
   "Riedberger Horn": [
    {
     "date": "2026-12-11",
-    "snow_cm": 8,
-    "precip_mm": 8.0,
+    "snow_cm": 5,
+    "precip_mm": 5.1,
     "tmin": -8,
     "tmax": -4,
-    "wind_kmh": 22,
+    "wind_kmh": 19,
     "wind_dir": "W",
     "sun_h": 1.6,
-    "snowline": 900
+    "snowline": 800
    },
    {
     "date": "2026-12-12",
@@ -564,19 +564,21 @@
   },
   {
    "name": "Kanzelwand",
-   "status": "geöffnet",
+   "status": "in Vorbereitung",
    "km": "5,9 km",
-   "note": "",
+   "note": "Aufgrund der Wetterverhältnisse ist aktuell kein Farbetrieb möglich!",
    "open": [
-    "Kanzelwandbahn",
     "Zwerenalpbahn"
    ],
    "closed": [
+    "Ideallift",
+    "Kanzelwandbahn",
     "Zweiländerbahn",
-    "Kesslerlift"
+    "Kesslerlift",
+    "Schwandlift"
    ],
    "pistes_open": 2,
-   "pistes_total": 7
+   "pistes_total": 9
   },
   {
    "name": "Nebelhorn",
@@ -589,9 +591,9 @@
     "Nebelhornbahn II",
     "Nebelhorn Gipfelbahn",
     "Koblat",
-    "Sonngehren",
     "NTC-Wintererlebnispark",
-    "Seealp-Lift"
+    "Seealp-Lift",
+    "Sonngehren"
    ],
    "pistes_open": 0,
    "pistes_total": 13
@@ -602,13 +604,13 @@
    "km": "5,5 km",
    "note": "",
    "open": [
+    "Söllereckbahn",
     "Schrattenwangbahn",
     "Ochsenhöflelift",
     "Söllis Winterwelt 1",
     "Söllis Winterwelt 2"
    ],
    "closed": [
-    "Söllereckbahn",
     "Höllwieslift",
     "Wannenköpflelift"
    ],
@@ -658,6 +660,7 @@
    "note": "Die Walmendingerhornbahn wird erneuert - die Wiedereröffnung ist am 24. Dezember 2026 geplant!",
    "open": [],
    "closed": [
+    "Wildentallift",
     "Walmendingerhornbahn",
     "Doppelsessellift Walmendingerhorn",
     "Muttelberg",
@@ -665,10 +668,10 @@
     "Mooslift"
    ],
    "pistes_open": 0,
-   "pistes_total": 14
+   "pistes_total": 17
   }
  ],
- "lift_stand": "Live, 11.12. 10:12",
+ "lift_stand": "Live, 11.12. 11:57",
  "warnings": [],
  "sources": [
   [
