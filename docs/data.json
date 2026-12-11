@@ -1,18 +1,18 @@
 {
- "generated": "11.12.2026 17:50",
+ "generated": "11.12.2026 19:37",
  "mode": "live",
  "wx_src": "Quelle: MET Norway. Neuschnee aus Niederschlag × Temperatur abgeleitet, Sonne aus Bewölkung geschätzt, Wind als Modellmittel (Böen am Grat deutlich stärker).",
  "days": [
   {
    "date": "2026-12-11",
    "snow_cm": 4,
-   "precip_mm": 4.3,
+   "precip_mm": 3.5,
    "tmin": -10,
-   "tmax": -9,
+   "tmax": -10,
    "wind_kmh": 15,
    "wind_dir": "W",
    "sun_h": 0.0,
-   "snowline": 500,
+   "snowline": 400,
    "lifts_factor": 0.96
   },
   {
@@ -91,13 +91,13 @@
    {
     "date": "2026-12-11",
     "snow_cm": 4,
-    "precip_mm": 4.3,
+    "precip_mm": 3.5,
     "tmin": -10,
-    "tmax": -9,
+    "tmax": -10,
     "wind_kmh": 15,
     "wind_dir": "W",
     "sun_h": 0.0,
-    "snowline": 500,
+    "snowline": 400,
     "lifts_factor": 0.96
    },
    {
@@ -175,14 +175,14 @@
   "Nebelhorn": [
    {
     "date": "2026-12-11",
-    "snow_cm": 4,
-    "precip_mm": 3.8,
+    "snow_cm": 3,
+    "precip_mm": 3.3,
     "tmin": -10,
-    "tmax": -9,
+    "tmax": -10,
     "wind_kmh": 14,
     "wind_dir": "W",
     "sun_h": 0.0,
-    "snowline": 500
+    "snowline": 400
    },
    {
     "date": "2026-12-12",
@@ -254,14 +254,14 @@
   "Fellhorn": [
    {
     "date": "2026-12-11",
-    "snow_cm": 4,
-    "precip_mm": 3.7,
+    "snow_cm": 3,
+    "precip_mm": 3.1,
     "tmin": -8,
-    "tmax": -7,
+    "tmax": -8,
     "wind_kmh": 15,
     "wind_dir": "W",
     "sun_h": 0.0,
-    "snowline": 600
+    "snowline": 400
    },
    {
     "date": "2026-12-12",
@@ -336,7 +336,7 @@
     "snow_cm": 2,
     "precip_mm": 2.4,
     "tmin": -8,
-    "tmax": -6,
+    "tmax": -7,
     "wind_kmh": 19,
     "wind_dir": "W",
     "sun_h": 0.0,
@@ -675,7 +675,7 @@
    "pistes_total": 17
   }
  ],
- "lift_stand": "Live, 11.12. 17:50",
+ "lift_stand": "Live, 11.12. 19:37",
  "warnings": [],
  "sources": [
   [
