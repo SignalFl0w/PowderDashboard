@@ -1,5 +1,5 @@
 {
- "generated": "12.12.2026 15:39",
+ "generated": "12.12.2026 17:27",
  "mode": "live",
  "wx_src": "Quelle: MET Norway. Neuschnee aus Niederschlag × Temperatur abgeleitet, Sonne aus Bewölkung geschätzt, Wind als Modellmittel (Böen am Grat deutlich stärker).",
  "days": [
@@ -8,10 +8,10 @@
    "snow_cm": 0,
    "precip_mm": 0.0,
    "tmin": -17,
-   "tmax": -8,
+   "tmax": -14,
    "wind_kmh": 10,
    "wind_dir": "S",
-   "sun_h": 1.0,
+   "sun_h": 0.0,
    "snowline": null,
    "lifts_factor": 1
   },
@@ -93,10 +93,10 @@
     "snow_cm": 0,
     "precip_mm": 0.0,
     "tmin": -17,
-    "tmax": -8,
+    "tmax": -14,
     "wind_kmh": 10,
     "wind_dir": "S",
-    "sun_h": 1.0,
+    "sun_h": 0.0,
     "snowline": null,
     "lifts_factor": 1
    },
@@ -178,10 +178,10 @@
     "snow_cm": 0,
     "precip_mm": 0.0,
     "tmin": -18,
-    "tmax": -9,
+    "tmax": -14,
     "wind_kmh": 10,
     "wind_dir": "S",
-    "sun_h": 1.0,
+    "sun_h": 0.0,
     "snowline": null
    },
    {
@@ -257,10 +257,10 @@
     "snow_cm": 0,
     "precip_mm": 0.0,
     "tmin": -18,
-    "tmax": -7,
+    "tmax": -12,
     "wind_kmh": 10,
     "wind_dir": "S",
-    "sun_h": 1.0,
+    "sun_h": 0.0,
     "snowline": null
    },
    {
@@ -336,10 +336,10 @@
     "snow_cm": 0,
     "precip_mm": 0.0,
     "tmin": -15,
-    "tmax": -5,
+    "tmax": -10,
     "wind_kmh": 11,
     "wind_dir": "S",
-    "sun_h": 1.0,
+    "sun_h": 0.0,
     "snowline": null
    },
    {
@@ -414,19 +414,24 @@
   "DE-BY-12": {
    "name": "Allgäuer Hauptkamm",
    "area": "Oberstdorf, Nebelhorn, Fellhorn",
-   "level": 4,
-   "low": 4,
-   "valid": "2026-12-12",
+   "level": 3,
+   "low": 2,
+   "valid": "2026-12-13",
    "ratings": [
-    "Stufe 4"
+    "Stufe 2 unterhalb 1500 m",
+    "Stufe 3 oberhalb 1500 m"
    ],
    "problems": [
     {
-     "type": "Neuschnee",
+     "type": "Triebschnee",
      "aspects": [
-      "alle"
+      "N",
+      "S",
+      "NO",
+      "O",
+      "SO"
      ],
-     "elev": ""
+     "elev": "oberhalb 1500 m"
     },
     {
      "type": "Altschnee",
@@ -437,14 +442,7 @@
       "NO",
       "O"
      ],
-     "elev": "oberhalb 1400 m"
-    },
-    {
-     "type": "Gleitschnee",
-     "aspects": [
-      "alle"
-     ],
-     "elev": "unterhalb 2000 m"
+     "elev": "oberhalb 1500 m"
     }
    ],
    "tendency": ""
@@ -452,12 +450,12 @@
   "AT-08-02": {
    "name": "Allgäuer Alpen West",
    "area": "Kleinwalsertal, Ifen, Widderstein",
-   "level": 4,
-   "low": 3,
-   "valid": "2026-12-12",
+   "level": 3,
+   "low": 2,
+   "valid": "2026-12-13",
    "ratings": [
-    "Stufe 3 unterhalb Waldgrenze",
-    "Stufe 4 oberhalb Waldgrenze"
+    "Stufe 2 unterhalb Waldgrenze",
+    "Stufe 3 oberhalb Waldgrenze"
    ],
    "problems": [
     {
@@ -476,7 +474,7 @@
      "aspects": [
       "alle"
      ],
-     "elev": "oberhalb 1400 m"
+     "elev": "oberhalb Waldgrenze"
     }
    ],
    "tendency": "gleichbleibend"
@@ -485,18 +483,23 @@
    "name": "Allgäuer Vorberge",
    "area": "Hörner, Nagelfluhkette, Hochgrat",
    "level": 3,
-   "low": 3,
-   "valid": "2026-12-12",
+   "low": 2,
+   "valid": "2026-12-13",
    "ratings": [
-    "Stufe 3"
+    "Stufe 2 unterhalb 1500 m",
+    "Stufe 3 oberhalb 1500 m"
    ],
    "problems": [
     {
-     "type": "Neuschnee",
+     "type": "Triebschnee",
      "aspects": [
-      "alle"
+      "N",
+      "S",
+      "NO",
+      "O",
+      "SO"
      ],
-     "elev": ""
+     "elev": "oberhalb 1500 m"
     },
     {
      "type": "Altschnee",
@@ -507,7 +510,7 @@
       "NO",
       "O"
      ],
-     "elev": "oberhalb 1400 m"
+     "elev": "oberhalb 1500 m"
     }
    ],
    "tendency": ""
@@ -515,12 +518,12 @@
   "AT-07-01": {
    "name": "Allgäuer Alpen Ost (Tirol)",
    "area": "Tannheimer Seite, Lechtal-Rand",
-   "level": 4,
-   "low": 3,
-   "valid": "2026-12-12",
+   "level": 3,
+   "low": 2,
+   "valid": "2026-12-13",
    "ratings": [
-    "Stufe 3 unterhalb Waldgrenze",
-    "Stufe 4 oberhalb Waldgrenze"
+    "Stufe 2 unterhalb Waldgrenze",
+    "Stufe 3 oberhalb Waldgrenze"
    ],
    "problems": [
     {
@@ -531,13 +534,6 @@
       "O",
       "NW",
       "W"
-     ],
-     "elev": "oberhalb Waldgrenze"
-    },
-    {
-     "type": "Neuschnee",
-     "aspects": [
-      "alle"
      ],
      "elev": "oberhalb Waldgrenze"
     }
@@ -586,7 +582,7 @@
   {
    "name": "Nebelhorn",
    "status": "geöffnet",
-   "km": "2,5 km",
+   "km": "6,3 km",
    "note": "",
    "open": [
     "Nebelhornbahn I",
@@ -599,7 +595,7 @@
    "closed": [
     "Sonngehren"
    ],
-   "pistes_open": 3,
+   "pistes_open": 5,
    "pistes_total": 12
   },
   {
@@ -624,22 +620,22 @@
   {
    "name": "Heuberg",
    "status": "geöffnet",
-   "km": "3,7 km",
+   "km": "6,3 km",
    "note": "Die Heuberg- und Parsennbahn sind im täglichen Winterbetrieb. Die geöffneten Pisten sind sehr gut präpariert. Wir freuen uns auf Euren Besuch.",
    "open": [
     "Parsennbahn",
-    "Skikuli Parsenn"
+    "Skikuli Parsenn",
+    "Heubergbahn"
    ],
    "closed": [
     "Hubertuslift",
-    "Heubergbahn",
     "Schlößlelift",
     "Heubergmuldelift",
     "Schöntallift",
     "Doppelsessellift Zaferna",
     "Förderband Schützabühl"
    ],
-   "pistes_open": 2,
+   "pistes_open": 4,
    "pistes_total": 15
   },
   {
@@ -675,7 +671,7 @@
    "pistes_total": 17
   }
  ],
- "lift_stand": "Live, 12.12. 15:39",
+ "lift_stand": "Live, 12.12. 17:27",
  "warnings": [],
  "sources": [
   [
