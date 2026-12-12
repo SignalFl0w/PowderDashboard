@@ -1,5 +1,5 @@
 {
- "generated": "12.12.2026 09:56",
+ "generated": "12.12.2026 11:36",
  "mode": "live",
  "wx_src": "Quelle: MET Norway. Neuschnee aus Niederschlag × Temperatur abgeleitet, Sonne aus Bewölkung geschätzt, Wind als Modellmittel (Böen am Grat deutlich stärker).",
  "days": [
@@ -10,10 +10,10 @@
    "tmin": -17,
    "tmax": -7,
    "wind_kmh": 10,
-   "wind_dir": "SW",
-   "sun_h": 5.8,
+   "wind_dir": "S",
+   "sun_h": 4.8,
    "snowline": null,
-   "lifts_factor": 0.96
+   "lifts_factor": 1
   },
   {
    "date": "2026-12-13",
@@ -95,10 +95,10 @@
     "tmin": -17,
     "tmax": -7,
     "wind_kmh": 10,
-    "wind_dir": "SW",
-    "sun_h": 5.8,
+    "wind_dir": "S",
+    "sun_h": 4.8,
     "snowline": null,
-    "lifts_factor": 0.96
+    "lifts_factor": 1
    },
    {
     "date": "2026-12-13",
@@ -180,8 +180,8 @@
     "tmin": -18,
     "tmax": -8,
     "wind_kmh": 10,
-    "wind_dir": "SW",
-    "sun_h": 5.6,
+    "wind_dir": "S",
+    "sun_h": 4.7,
     "snowline": null
    },
    {
@@ -259,8 +259,8 @@
     "tmin": -18,
     "tmax": -5,
     "wind_kmh": 10,
-    "wind_dir": "SW",
-    "sun_h": 5.6,
+    "wind_dir": "S",
+    "sun_h": 4.7,
     "snowline": null
    },
    {
@@ -339,7 +339,7 @@
     "tmax": -4,
     "wind_kmh": 10,
     "wind_dir": "SW",
-    "sun_h": 5.5,
+    "sun_h": 4.6,
     "snowline": null
    },
    {
@@ -568,19 +568,19 @@
   {
    "name": "Kanzelwand",
    "status": "geöffnet",
-   "km": "6,5 km",
+   "km": "9,5 km",
    "note": "",
    "open": [
     "Kanzelwandbahn",
+    "Zweiländerbahn",
     "Zwerenalpbahn",
-    "Kesslerlift"
+    "Kesslerlift",
+    "Ideallift"
    ],
    "closed": [
-    "Ideallift",
-    "Zweiländerbahn",
     "Schwandlift"
    ],
-   "pistes_open": 3,
+   "pistes_open": 5,
    "pistes_total": 9
   },
   {
@@ -675,7 +675,7 @@
    "pistes_total": 17
   }
  ],
- "lift_stand": "Live, 12.12. 09:56",
+ "lift_stand": "Live, 12.12. 11:36",
  "warnings": [],
  "sources": [
   [
