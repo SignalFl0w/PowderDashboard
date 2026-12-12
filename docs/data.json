@@ -1,5 +1,5 @@
 {
- "generated": "12.12.2026 19:16",
+ "generated": "12.12.2026 20:39",
  "mode": "live",
  "wx_src": "Quelle: MET Norway. Neuschnee aus Niederschlag × Temperatur abgeleitet, Sonne aus Bewölkung geschätzt, Wind als Modellmittel (Böen am Grat deutlich stärker).",
  "days": [
@@ -178,7 +178,7 @@
     "snow_cm": 0,
     "precip_mm": 0.0,
     "tmin": -18,
-    "tmax": -16,
+    "tmax": -17,
     "wind_kmh": 10,
     "wind_dir": "S",
     "sun_h": 0.0,
@@ -257,7 +257,7 @@
     "snow_cm": 0,
     "precip_mm": 0.0,
     "tmin": -18,
-    "tmax": -15,
+    "tmax": -16,
     "wind_kmh": 10,
     "wind_dir": "S",
     "sun_h": 0.0,
@@ -671,7 +671,7 @@
    "pistes_total": 17
   }
  ],
- "lift_stand": "Live, 12.12. 19:16",
+ "lift_stand": "Live, 12.12. 20:39",
  "warnings": [],
  "sources": [
   [
