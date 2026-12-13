@@ -1,12 +1,12 @@
 {
- "generated": "13.12.2026 16:29",
+ "generated": "13.12.2026 18:28",
  "mode": "live",
  "wx_src": "Quelle: MET Norway. Neuschnee aus Niederschlag × Temperatur abgeleitet, Sonne aus Bewölkung geschätzt, Wind als Modellmittel (Böen am Grat deutlich stärker).",
  "days": [
   {
    "date": "2026-12-13",
-   "snow_cm": 12,
-   "precip_mm": 11.8,
+   "snow_cm": 7,
+   "precip_mm": 7.4,
    "tmin": -5,
    "tmax": -4,
    "wind_kmh": 16,
@@ -90,8 +90,8 @@
   "Hoher Ifen": [
    {
     "date": "2026-12-13",
-    "snow_cm": 12,
-    "precip_mm": 11.8,
+    "snow_cm": 7,
+    "precip_mm": 7.4,
     "tmin": -5,
     "tmax": -4,
     "wind_kmh": 16,
@@ -175,8 +175,8 @@
   "Nebelhorn": [
    {
     "date": "2026-12-13",
-    "snow_cm": 12,
-    "precip_mm": 11.9,
+    "snow_cm": 7,
+    "precip_mm": 7.3,
     "tmin": -5,
     "tmax": -4,
     "wind_kmh": 13,
@@ -254,8 +254,8 @@
   "Fellhorn": [
    {
     "date": "2026-12-13",
-    "snow_cm": 11,
-    "precip_mm": 11.2,
+    "snow_cm": 7,
+    "precip_mm": 6.9,
     "tmin": -4,
     "tmax": -3,
     "wind_kmh": 16,
@@ -333,8 +333,8 @@
   "Riedberger Horn": [
    {
     "date": "2026-12-13",
-    "snow_cm": 8,
-    "precip_mm": 8.5,
+    "snow_cm": 6,
+    "precip_mm": 5.7,
     "tmin": -3,
     "tmax": -3,
     "wind_kmh": 20,
@@ -416,22 +416,18 @@
    "area": "Oberstdorf, Nebelhorn, Fellhorn",
    "level": 3,
    "low": 2,
-   "valid": "2026-12-13",
+   "valid": "2026-12-14",
    "ratings": [
-    "Stufe 2 unterhalb 1500 m",
-    "Stufe 3 oberhalb 1500 m"
+    "Stufe 2 unterhalb Waldgrenze",
+    "Stufe 3 oberhalb Waldgrenze"
    ],
    "problems": [
     {
      "type": "Triebschnee",
      "aspects": [
-      "N",
-      "S",
-      "NO",
-      "O",
-      "SO"
+      "alle"
      ],
-     "elev": "oberhalb 1500 m"
+     "elev": "oberhalb Waldgrenze"
     },
     {
      "type": "Altschnee",
@@ -442,7 +438,7 @@
       "NO",
       "O"
      ],
-     "elev": "oberhalb 1500 m"
+     "elev": "oberhalb 1600 m"
     }
    ],
    "tendency": ""
@@ -452,10 +448,10 @@
    "area": "Kleinwalsertal, Ifen, Widderstein",
    "level": 3,
    "low": 2,
-   "valid": "2026-12-13",
+   "valid": "2026-12-14",
    "ratings": [
-    "Stufe 2 unterhalb Waldgrenze",
-    "Stufe 3 oberhalb Waldgrenze"
+    "Stufe 2 unterhalb 1800 m",
+    "Stufe 3 oberhalb 1800 m"
    ],
    "problems": [
     {
@@ -467,10 +463,10 @@
       "W",
       "NW"
      ],
-     "elev": "oberhalb Waldgrenze"
+     "elev": "oberhalb 1800 m"
     },
     {
-     "type": "Neuschnee",
+     "type": "Triebschnee",
      "aspects": [
       "alle"
      ],
@@ -484,22 +480,18 @@
    "area": "Hörner, Nagelfluhkette, Hochgrat",
    "level": 3,
    "low": 2,
-   "valid": "2026-12-13",
+   "valid": "2026-12-14",
    "ratings": [
-    "Stufe 2 unterhalb 1500 m",
-    "Stufe 3 oberhalb 1500 m"
+    "Stufe 2 unterhalb Waldgrenze",
+    "Stufe 3 oberhalb Waldgrenze"
    ],
    "problems": [
     {
      "type": "Triebschnee",
      "aspects": [
-      "N",
-      "S",
-      "NO",
-      "O",
-      "SO"
+      "alle"
      ],
-     "elev": "oberhalb 1500 m"
+     "elev": "oberhalb Waldgrenze"
     },
     {
      "type": "Altschnee",
@@ -510,7 +502,7 @@
       "NO",
       "O"
      ],
-     "elev": "oberhalb 1500 m"
+     "elev": "oberhalb 1600 m"
     }
    ],
    "tendency": ""
@@ -520,10 +512,10 @@
    "area": "Tannheimer Seite, Lechtal-Rand",
    "level": 3,
    "low": 2,
-   "valid": "2026-12-13",
+   "valid": "2026-12-14",
    "ratings": [
-    "Stufe 2 unterhalb Waldgrenze",
-    "Stufe 3 oberhalb Waldgrenze"
+    "Stufe 2 unterhalb 1800 m",
+    "Stufe 3 oberhalb 1800 m"
    ],
    "problems": [
     {
@@ -535,7 +527,18 @@
       "NW",
       "W"
      ],
-     "elev": "oberhalb Waldgrenze"
+     "elev": "oberhalb 1800 m"
+    },
+    {
+     "type": "Triebschnee",
+     "aspects": [
+      "NO",
+      "N",
+      "SO",
+      "O",
+      "NW"
+     ],
+     "elev": "oberhalb 1800 m"
     }
    ],
    "tendency": "gleichbleibend"
@@ -549,10 +552,14 @@
    "note": "",
    "open": [
     "Fellhornbahn II",
-    "Fellhorn-Gipfelbahn"
+    "Fellhorn-Gipfelbahn",
+    "See-Eck Bahn",
+    "Möserbahn",
+    "Swisscord"
    ],
    "closed": [
-    "Fellhornbahn I"
+    "Fellhornbahn I",
+    "Scheidtobel"
    ],
    "pistes_open": 6,
    "pistes_total": 20
@@ -563,9 +570,15 @@
    "km": "7,9 km",
    "note": "",
    "open": [
-    "Kanzelwandbahn"
+    "Kanzelwandbahn",
+    "Zweiländerbahn",
+    "Zwerenalpbahn",
+    "Kesslerlift",
+    "Ideallift"
    ],
-   "closed": [],
+   "closed": [
+    "Schwandlift"
+   ],
    "pistes_open": 4,
    "pistes_total": 9
   },
@@ -577,9 +590,14 @@
    "open": [
     "Nebelhornbahn I",
     "Nebelhornbahn II",
-    "Nebelhorn Gipfelbahn"
+    "Nebelhorn Gipfelbahn",
+    "Koblat",
+    "Seealp-Lift"
    ],
-   "closed": [],
+   "closed": [
+    "Sonngehren",
+    "NTC-Wintererlebnispark"
+   ],
    "pistes_open": 4,
    "pistes_total": 12
   },
@@ -589,9 +607,16 @@
    "km": "5,5 km",
    "note": "",
    "open": [
-    "Söllereckbahn"
+    "Söllereckbahn",
+    "Schrattenwangbahn",
+    "Ochsenhöflelift",
+    "Söllis Winterwelt 1",
+    "Söllis Winterwelt 2"
    ],
-   "closed": [],
+   "closed": [
+    "Höllwieslift",
+    "Wannenköpflelift"
+   ],
    "pistes_open": 6,
    "pistes_total": 13
   },
@@ -601,10 +626,17 @@
    "km": "6,3 km",
    "note": "Die Heuberg- und Parsennbahn sind im täglichen Winterbetrieb. Die geöffneten Pisten sind sehr gut präpariert. Wir freuen uns auf Euren Besuch.",
    "open": [
+    "Parsennbahn",
+    "Skikuli Parsenn",
     "Heubergbahn"
    ],
    "closed": [
-    "Doppelsessellift Zaferna"
+    "Hubertuslift",
+    "Schlößlelift",
+    "Heubergmuldelift",
+    "Schöntallift",
+    "Doppelsessellift Zaferna",
+    "Förderband Schützabühl"
    ],
    "pistes_open": 4,
    "pistes_total": 15
@@ -615,7 +647,10 @@
    "km": "7,7 km",
    "note": "Am Ifen sind alle Anlagen im täglichen Winterbetrieb. Die geöffneten Pisten sind sehr gut befahrbar. Unser Bergrestaurant Tafel & Zunder verwöhnt Euch mit vielen köstlichen Spezialitäten. Wir freuen uns auf Euren Besuch.",
    "open": [
-    "Ifen I"
+    "Ifen I",
+    "Ifen II",
+    "Olympiabahn",
+    "Gaisbühllift"
    ],
    "closed": [],
    "pistes_open": 4,
@@ -628,13 +663,18 @@
    "note": "Die Walmendingerhornbahn wird erneuert - die Wiedereröffnung ist am 24. Dezember 2026 geplant!",
    "open": [],
    "closed": [
-    "Walmendingerhornbahn"
+    "Walmendingerhornbahn",
+    "Doppelsessellift Walmendingerhorn",
+    "Muttelberg",
+    "Jedermannlift",
+    "Mooslift",
+    "Wildentallift"
    ],
    "pistes_open": 0,
    "pistes_total": 17
   }
  ],
- "lift_stand": "Live, 13.12. 16:29",
+ "lift_stand": "Live, 13.12. 18:28",
  "warnings": [],
  "sources": [
   [
