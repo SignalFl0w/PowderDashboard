@@ -1,19 +1,19 @@
 {
- "generated": "13.12.2026 08:19",
+ "generated": "13.12.2026 10:57",
  "mode": "live",
  "wx_src": "Quelle: MET Norway. Neuschnee aus Niederschlag × Temperatur abgeleitet, Sonne aus Bewölkung geschätzt, Wind als Modellmittel (Böen am Grat deutlich stärker).",
  "days": [
   {
    "date": "2026-12-13",
-   "snow_cm": 13,
-   "precip_mm": 12.9,
-   "tmin": -9,
+   "snow_cm": 12,
+   "precip_mm": 12.4,
+   "tmin": -7,
    "tmax": -4,
    "wind_kmh": 21,
    "wind_dir": "SW",
    "sun_h": 0.5,
    "snowline": 1300,
-   "lifts_factor": 1
+   "lifts_factor": 0.87
   },
   {
    "date": "2026-12-14",
@@ -90,15 +90,15 @@
   "Hoher Ifen": [
    {
     "date": "2026-12-13",
-    "snow_cm": 13,
-    "precip_mm": 12.9,
-    "tmin": -9,
+    "snow_cm": 12,
+    "precip_mm": 12.4,
+    "tmin": -7,
     "tmax": -4,
     "wind_kmh": 21,
     "wind_dir": "SW",
     "sun_h": 0.5,
     "snowline": 1300,
-    "lifts_factor": 1
+    "lifts_factor": 0.87
    },
    {
     "date": "2026-12-14",
@@ -176,11 +176,11 @@
    {
     "date": "2026-12-13",
     "snow_cm": 13,
-    "precip_mm": 13.0,
-    "tmin": -10,
+    "precip_mm": 12.7,
+    "tmin": -7,
     "tmax": -3,
     "wind_kmh": 18,
-    "wind_dir": "SW",
+    "wind_dir": "W",
     "sun_h": 0.4,
     "snowline": 1400
    },
@@ -254,9 +254,9 @@
   "Fellhorn": [
    {
     "date": "2026-12-13",
-    "snow_cm": 13,
-    "precip_mm": 12.9,
-    "tmin": -8,
+    "snow_cm": 12,
+    "precip_mm": 12.5,
+    "tmin": -6,
     "tmax": -2,
     "wind_kmh": 19,
     "wind_dir": "SW",
@@ -333,9 +333,9 @@
   "Riedberger Horn": [
    {
     "date": "2026-12-13",
-    "snow_cm": 14,
-    "precip_mm": 13.8,
-    "tmin": -6,
+    "snow_cm": 13,
+    "precip_mm": 13.4,
+    "tmin": -4,
     "tmax": -1,
     "wind_kmh": 25,
     "wind_dir": "SW",
@@ -545,38 +545,38 @@
   {
    "name": "Fellhorn",
    "status": "geöffnet",
-   "km": "11 km",
-   "note": "",
+   "km": "13 km",
+   "note": "Die Fellhornbahn ist im Winterbetrieb. Die geöffneten Pisten sind bestens präpariert. Der Verbund zur Kanzelwandbahn ist nicht hergestellt.",
    "open": [
     "Fellhornbahn II",
     "Fellhorn-Gipfelbahn",
     "See-Eck Bahn",
-    "Möserbahn",
-    "Swisscord"
+    "Möserbahn"
    ],
    "closed": [
+    "Swisscord",
     "Fellhornbahn I",
     "Scheidtobel"
    ],
-   "pistes_open": 7,
+   "pistes_open": 8,
    "pistes_total": 20
   },
   {
    "name": "Kanzelwand",
-   "status": "geöffnet",
-   "km": "9,5 km",
-   "note": "",
+   "status": "geschlossen",
+   "km": "2,2 km",
+   "note": "Aufgrund der Wind- und Wetterverhältnisse bleibt die Kanzelwandbahn heute geschlossen. Der Kesslerlift ist geöffnet.",
    "open": [
-    "Kanzelwandbahn",
-    "Zweiländerbahn",
-    "Zwerenalpbahn",
     "Kesslerlift",
     "Ideallift"
    ],
    "closed": [
+    "Kanzelwandbahn",
+    "Zweiländerbahn",
+    "Zwerenalpbahn",
     "Schwandlift"
    ],
-   "pistes_open": 5,
+   "pistes_open": 2,
    "pistes_total": 9
   },
   {
@@ -586,14 +586,14 @@
    "note": "",
    "open": [
     "Nebelhornbahn I",
-    "NTC-Wintererlebnispark",
     "Seealp-Lift"
    ],
    "closed": [
     "Nebelhornbahn II",
     "Nebelhorn Gipfelbahn",
     "Koblat",
-    "Sonngehren"
+    "Sonngehren",
+    "NTC-Wintererlebnispark"
    ],
    "pistes_open": 2,
    "pistes_total": 12
@@ -671,7 +671,7 @@
    "pistes_total": 17
   }
  ],
- "lift_stand": "Live, 13.12. 08:19",
+ "lift_stand": "Live, 13.12. 10:57",
  "warnings": [],
  "sources": [
   [
