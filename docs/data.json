@@ -1,5 +1,5 @@
 {
- "generated": "14.12.2026 16:15",
+ "generated": "14.12.2026 17:58",
  "mode": "live",
  "wx_src": "Quelle: MET Norway. Neuschnee aus Niederschlag × Temperatur abgeleitet, Sonne aus Bewölkung geschätzt, Wind als Modellmittel (Böen am Grat deutlich stärker).",
  "days": [
@@ -9,7 +9,7 @@
    "precip_mm": 0.0,
    "tmin": -6,
    "tmax": -5,
-   "wind_kmh": 9,
+   "wind_kmh": 8,
    "wind_dir": "SW",
    "sun_h": 0.0,
    "snowline": null,
@@ -94,7 +94,7 @@
     "precip_mm": 0.0,
     "tmin": -6,
     "tmax": -5,
-    "wind_kmh": 9,
+    "wind_kmh": 8,
     "wind_dir": "SW",
     "sun_h": 0.0,
     "snowline": null,
@@ -179,7 +179,7 @@
     "precip_mm": 0.0,
     "tmin": -6,
     "tmax": -5,
-    "wind_kmh": 10,
+    "wind_kmh": 9,
     "wind_dir": "S",
     "sun_h": 0.0,
     "snowline": null
@@ -258,7 +258,7 @@
     "precip_mm": 0.0,
     "tmin": -4,
     "tmax": -4,
-    "wind_kmh": 9,
+    "wind_kmh": 8,
     "wind_dir": "S",
     "sun_h": 0.0,
     "snowline": null
@@ -416,7 +416,7 @@
    "area": "Oberstdorf, Nebelhorn, Fellhorn",
    "level": 3,
    "low": 2,
-   "valid": "2026-12-14",
+   "valid": "2026-12-15",
    "ratings": [
     "Stufe 2 unterhalb Waldgrenze",
     "Stufe 3 oberhalb Waldgrenze"
@@ -425,7 +425,11 @@
     {
      "type": "Triebschnee",
      "aspects": [
-      "alle"
+      "N",
+      "SO",
+      "NO",
+      "O",
+      "S"
      ],
      "elev": "oberhalb Waldgrenze"
     },
@@ -434,11 +438,18 @@
      "aspects": [
       "N",
       "W",
-      "NW",
       "NO",
+      "NW",
       "O"
      ],
      "elev": "oberhalb 1600 m"
+    },
+    {
+     "type": "Nassschnee",
+     "aspects": [
+      "alle"
+     ],
+     "elev": "unterhalb 2000 m"
     }
    ],
    "tendency": ""
@@ -448,7 +459,7 @@
    "area": "Kleinwalsertal, Ifen, Widderstein",
    "level": 3,
    "low": 2,
-   "valid": "2026-12-14",
+   "valid": "2026-12-15",
    "ratings": [
     "Stufe 2 unterhalb 1800 m",
     "Stufe 3 oberhalb 1800 m"
@@ -457,18 +468,23 @@
     {
      "type": "Altschnee",
      "aspects": [
-      "NW",
+      "N",
+      "W",
       "O",
       "NO",
-      "N",
-      "W"
+      "NW"
      ],
      "elev": "oberhalb 1800 m"
     },
     {
      "type": "Triebschnee",
      "aspects": [
-      "alle"
+      "N",
+      "SO",
+      "W",
+      "O",
+      "NO",
+      "NW"
      ],
      "elev": "oberhalb Waldgrenze"
     }
@@ -480,7 +496,7 @@
    "area": "Hörner, Nagelfluhkette, Hochgrat",
    "level": 3,
    "low": 2,
-   "valid": "2026-12-14",
+   "valid": "2026-12-15",
    "ratings": [
     "Stufe 2 unterhalb Waldgrenze",
     "Stufe 3 oberhalb Waldgrenze"
@@ -489,7 +505,11 @@
     {
      "type": "Triebschnee",
      "aspects": [
-      "alle"
+      "N",
+      "SO",
+      "NO",
+      "O",
+      "S"
      ],
      "elev": "oberhalb Waldgrenze"
     },
@@ -498,11 +518,18 @@
      "aspects": [
       "N",
       "W",
-      "NW",
       "NO",
+      "NW",
       "O"
      ],
      "elev": "oberhalb 1600 m"
+    },
+    {
+     "type": "Nassschnee",
+     "aspects": [
+      "alle"
+     ],
+     "elev": "unterhalb 2000 m"
     }
    ],
    "tendency": ""
@@ -512,7 +539,7 @@
    "area": "Tannheimer Seite, Lechtal-Rand",
    "level": 3,
    "low": 2,
-   "valid": "2026-12-14",
+   "valid": "2026-12-15",
    "ratings": [
     "Stufe 2 unterhalb 1800 m",
     "Stufe 3 oberhalb 1800 m"
@@ -674,7 +701,7 @@
    "pistes_total": 17
   }
  ],
- "lift_stand": "Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Live, 14.12. 11:31",
+ "lift_stand": "Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Live, 14.12. 11:31",
  "warnings": [
   "Liftstatus nicht abrufbar (Statusseite enthielt keine erkennbaren Bergbahnen)."
  ],
