@@ -1,20 +1,8 @@
 {
- "generated": "14.12.2026 21:41",
+ "generated": "14.12.2026 23:31",
  "mode": "live",
  "wx_src": "Quelle: MET Norway. Neuschnee aus Niederschlag × Temperatur abgeleitet, Sonne aus Bewölkung geschätzt, Wind als Modellmittel (Böen am Grat deutlich stärker).",
  "days": [
-  {
-   "date": "2026-12-14",
-   "snow_cm": 0,
-   "precip_mm": 0.0,
-   "tmin": -6,
-   "tmax": -5,
-   "wind_kmh": 9,
-   "wind_dir": "S",
-   "sun_h": 0.0,
-   "snowline": null,
-   "lifts_factor": 1
-  },
   {
    "date": "2026-12-15",
    "snow_cm": 0,
@@ -74,6 +62,18 @@
    "sun_h": 1.2,
    "snowline": null,
    "lifts_factor": 1.0
+  },
+  {
+   "date": "2026-12-20",
+   "snow_cm": 9,
+   "precip_mm": 9.0,
+   "tmin": -10,
+   "tmax": -2,
+   "wind_kmh": 11,
+   "wind_dir": "S",
+   "sun_h": 0.3,
+   "snowline": 1500,
+   "lifts_factor": 1.0
   }
  ],
  "history": [
@@ -88,18 +88,6 @@
  ],
  "spots": {
   "Hoher Ifen": [
-   {
-    "date": "2026-12-14",
-    "snow_cm": 0,
-    "precip_mm": 0.0,
-    "tmin": -6,
-    "tmax": -5,
-    "wind_kmh": 9,
-    "wind_dir": "S",
-    "sun_h": 0.0,
-    "snowline": null,
-    "lifts_factor": 1
-   },
    {
     "date": "2026-12-15",
     "snow_cm": 0,
@@ -169,21 +157,22 @@
     "wind_kmh": 11,
     "wind_dir": "S",
     "sun_h": 0.3,
-    "snowline": 1500
+    "snowline": 1500,
+    "lifts_factor": 1.0
+   },
+   {
+    "date": "2026-12-21",
+    "snow_cm": 5,
+    "precip_mm": 4.7,
+    "tmin": -7,
+    "tmax": -5,
+    "wind_kmh": 4,
+    "wind_dir": "NW",
+    "sun_h": 0.0,
+    "snowline": 1200
    }
   ],
   "Nebelhorn": [
-   {
-    "date": "2026-12-14",
-    "snow_cm": 0,
-    "precip_mm": 0.0,
-    "tmin": -6,
-    "tmax": -5,
-    "wind_kmh": 8,
-    "wind_dir": "S",
-    "sun_h": 0.0,
-    "snowline": null
-   },
    {
     "date": "2026-12-15",
     "snow_cm": 0,
@@ -249,20 +238,20 @@
     "wind_dir": "S",
     "sun_h": 0.0,
     "snowline": 1500
+   },
+   {
+    "date": "2026-12-21",
+    "snow_cm": 2,
+    "precip_mm": 2.1,
+    "tmin": -8,
+    "tmax": -4,
+    "wind_kmh": 3,
+    "wind_dir": "NW",
+    "sun_h": 0.6,
+    "snowline": 1200
    }
   ],
   "Fellhorn": [
-   {
-    "date": "2026-12-14",
-    "snow_cm": 0,
-    "precip_mm": 0.0,
-    "tmin": -4,
-    "tmax": -4,
-    "wind_kmh": 8,
-    "wind_dir": "S",
-    "sun_h": 0.0,
-    "snowline": null
-   },
    {
     "date": "2026-12-15",
     "snow_cm": 0,
@@ -328,20 +317,20 @@
     "wind_dir": "S",
     "sun_h": 0.0,
     "snowline": 1500
+   },
+   {
+    "date": "2026-12-21",
+    "snow_cm": 5,
+    "precip_mm": 4.7,
+    "tmin": -7,
+    "tmax": -3,
+    "wind_kmh": 3,
+    "wind_dir": "NW",
+    "sun_h": 0.0,
+    "snowline": 1200
    }
   ],
   "Riedberger Horn": [
-   {
-    "date": "2026-12-14",
-    "snow_cm": 0,
-    "precip_mm": 0.0,
-    "tmin": -3,
-    "tmax": -3,
-    "wind_kmh": 16,
-    "wind_dir": "SW",
-    "sun_h": 0.0,
-    "snowline": null
-   },
    {
     "date": "2026-12-15",
     "snow_cm": 0,
@@ -407,6 +396,17 @@
     "wind_dir": "SO",
     "sun_h": 1.4,
     "snowline": 1300
+   },
+   {
+    "date": "2026-12-21",
+    "snow_cm": 2,
+    "precip_mm": 2.1,
+    "tmin": -6,
+    "tmax": -2,
+    "wind_kmh": 4,
+    "wind_dir": "S",
+    "sun_h": 0.4,
+    "snowline": 1100
    }
   ]
  },
@@ -701,7 +701,7 @@
    "pistes_total": 17
   }
  ],
- "lift_stand": "Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Live, 14.12. 11:31",
+ "lift_stand": "Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Live, 14.12. 11:31",
  "warnings": [
   "Liftstatus nicht abrufbar (Statusseite enthielt keine erkennbaren Bergbahnen)."
  ],
