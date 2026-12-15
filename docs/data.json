@@ -1,20 +1,8 @@
 {
- "generated": "15.12.2026 20:46",
+ "generated": "15.12.2026 22:29",
  "mode": "live",
  "wx_src": "Quelle: MET Norway. Neuschnee aus Niederschlag × Temperatur abgeleitet, Sonne aus Bewölkung geschätzt, Wind als Modellmittel (Böen am Grat deutlich stärker).",
  "days": [
-  {
-   "date": "2026-12-15",
-   "snow_cm": 0,
-   "precip_mm": 0.0,
-   "tmin": -5,
-   "tmax": -4,
-   "wind_kmh": 4,
-   "wind_dir": "S",
-   "sun_h": 0.0,
-   "snowline": null,
-   "lifts_factor": 1
-  },
   {
    "date": "2026-12-16",
    "snow_cm": 0,
@@ -23,7 +11,7 @@
    "tmax": 5,
    "wind_kmh": 9,
    "wind_dir": "S",
-   "sun_h": 7.8,
+   "sun_h": 7.6,
    "snowline": null,
    "lifts_factor": 1.0
   },
@@ -35,7 +23,7 @@
    "tmax": 1,
    "wind_kmh": 8,
    "wind_dir": "S",
-   "sun_h": 3.4,
+   "sun_h": 3.2,
    "snowline": null,
    "lifts_factor": 1.0
   },
@@ -43,11 +31,11 @@
    "date": "2026-12-18",
    "snow_cm": 0,
    "precip_mm": 0.0,
-   "tmin": -8,
-   "tmax": 1,
-   "wind_kmh": 13,
+   "tmin": -10,
+   "tmax": 2,
+   "wind_kmh": 14,
    "wind_dir": "S",
-   "sun_h": 3.7,
+   "sun_h": 3.4,
    "snowline": null,
    "lifts_factor": 1.0
   },
@@ -74,6 +62,18 @@
    "sun_h": 1.2,
    "snowline": 1400,
    "lifts_factor": 1.0
+  },
+  {
+   "date": "2026-12-21",
+   "snow_cm": 0,
+   "precip_mm": 0.4,
+   "tmin": -10,
+   "tmax": -5,
+   "wind_kmh": 6,
+   "wind_dir": "NW",
+   "sun_h": 3.3,
+   "snowline": null,
+   "lifts_factor": 1.0
   }
  ],
  "history": [
@@ -89,18 +89,6 @@
  "spots": {
   "Hoher Ifen": [
    {
-    "date": "2026-12-15",
-    "snow_cm": 0,
-    "precip_mm": 0.0,
-    "tmin": -5,
-    "tmax": -4,
-    "wind_kmh": 4,
-    "wind_dir": "S",
-    "sun_h": 0.0,
-    "snowline": null,
-    "lifts_factor": 1
-   },
-   {
     "date": "2026-12-16",
     "snow_cm": 0,
     "precip_mm": 0.0,
@@ -108,7 +96,7 @@
     "tmax": 5,
     "wind_kmh": 9,
     "wind_dir": "S",
-    "sun_h": 7.8,
+    "sun_h": 7.6,
     "snowline": null,
     "lifts_factor": 1.0
    },
@@ -120,7 +108,7 @@
     "tmax": 1,
     "wind_kmh": 8,
     "wind_dir": "S",
-    "sun_h": 3.4,
+    "sun_h": 3.2,
     "snowline": null,
     "lifts_factor": 1.0
    },
@@ -128,11 +116,11 @@
     "date": "2026-12-18",
     "snow_cm": 0,
     "precip_mm": 0.0,
-    "tmin": -8,
-    "tmax": 1,
-    "wind_kmh": 13,
+    "tmin": -10,
+    "tmax": 2,
+    "wind_kmh": 14,
     "wind_dir": "S",
-    "sun_h": 3.7,
+    "sun_h": 3.4,
     "snowline": null,
     "lifts_factor": 1.0
    },
@@ -169,21 +157,22 @@
     "wind_kmh": 6,
     "wind_dir": "NW",
     "sun_h": 3.3,
-    "snowline": null
+    "snowline": null,
+    "lifts_factor": 1.0
+   },
+   {
+    "date": "2026-12-22",
+    "snow_cm": 4,
+    "precip_mm": 4.0,
+    "tmin": -15,
+    "tmax": -4,
+    "wind_kmh": 8,
+    "wind_dir": "S",
+    "sun_h": 5.2,
+    "snowline": 1200
    }
   ],
   "Nebelhorn": [
-   {
-    "date": "2026-12-15",
-    "snow_cm": 0,
-    "precip_mm": 0.0,
-    "tmin": -6,
-    "tmax": -6,
-    "wind_kmh": 4,
-    "wind_dir": "SO",
-    "sun_h": 0.0,
-    "snowline": null
-   },
    {
     "date": "2026-12-16",
     "snow_cm": 0,
@@ -191,8 +180,8 @@
     "tmin": -8,
     "tmax": 4,
     "wind_kmh": 9,
-    "wind_dir": "SO",
-    "sun_h": 7.9,
+    "wind_dir": "S",
+    "sun_h": 7.7,
     "snowline": null
    },
    {
@@ -203,18 +192,18 @@
     "tmax": 0,
     "wind_kmh": 8,
     "wind_dir": "SO",
-    "sun_h": 3.4,
+    "sun_h": 3.1,
     "snowline": null
    },
    {
     "date": "2026-12-18",
     "snow_cm": 0,
     "precip_mm": 0.0,
-    "tmin": -8,
+    "tmin": -9,
     "tmax": 0,
     "wind_kmh": 14,
     "wind_dir": "SO",
-    "sun_h": 2.4,
+    "sun_h": 4.0,
     "snowline": null
    },
    {
@@ -249,20 +238,20 @@
     "wind_dir": "NW",
     "sun_h": 4.5,
     "snowline": null
+   },
+   {
+    "date": "2026-12-22",
+    "snow_cm": 3,
+    "precip_mm": 3.1,
+    "tmin": -15,
+    "tmax": -5,
+    "wind_kmh": 6,
+    "wind_dir": "S",
+    "sun_h": 4.9,
+    "snowline": 1100
    }
   ],
   "Fellhorn": [
-   {
-    "date": "2026-12-15",
-    "snow_cm": 0,
-    "precip_mm": 0.0,
-    "tmin": -5,
-    "tmax": -5,
-    "wind_kmh": 4,
-    "wind_dir": "S",
-    "sun_h": 0.0,
-    "snowline": null
-   },
    {
     "date": "2026-12-16",
     "snow_cm": 0,
@@ -271,7 +260,7 @@
     "tmax": 6,
     "wind_kmh": 9,
     "wind_dir": "S",
-    "sun_h": 7.9,
+    "sun_h": 7.7,
     "snowline": null
    },
    {
@@ -282,18 +271,18 @@
     "tmax": 2,
     "wind_kmh": 8,
     "wind_dir": "S",
-    "sun_h": 3.3,
+    "sun_h": 3.1,
     "snowline": null
    },
    {
     "date": "2026-12-18",
     "snow_cm": 0,
     "precip_mm": 0.0,
-    "tmin": -7,
-    "tmax": 2,
-    "wind_kmh": 13,
+    "tmin": -8,
+    "tmax": 3,
+    "wind_kmh": 14,
     "wind_dir": "S",
-    "sun_h": 2.6,
+    "sun_h": 3.6,
     "snowline": null
    },
    {
@@ -328,20 +317,20 @@
     "wind_dir": "NW",
     "sun_h": 3.7,
     "snowline": null
+   },
+   {
+    "date": "2026-12-22",
+    "snow_cm": 4,
+    "precip_mm": 3.6,
+    "tmin": -14,
+    "tmax": -3,
+    "wind_kmh": 7,
+    "wind_dir": "S",
+    "sun_h": 5.2,
+    "snowline": 1200
    }
   ],
   "Riedberger Horn": [
-   {
-    "date": "2026-12-15",
-    "snow_cm": 0,
-    "precip_mm": 0.0,
-    "tmin": -4,
-    "tmax": -4,
-    "wind_kmh": 4,
-    "wind_dir": "S",
-    "sun_h": 0.0,
-    "snowline": null
-   },
    {
     "date": "2026-12-16",
     "snow_cm": 0,
@@ -350,29 +339,29 @@
     "tmax": 6,
     "wind_kmh": 10,
     "wind_dir": "S",
-    "sun_h": 7.8,
+    "sun_h": 7.7,
     "snowline": null
    },
    {
     "date": "2026-12-17",
     "snow_cm": 0,
     "precip_mm": 0.0,
-    "tmin": -7,
+    "tmin": -6,
     "tmax": 3,
     "wind_kmh": 12,
     "wind_dir": "SO",
-    "sun_h": 3.3,
+    "sun_h": 3.2,
     "snowline": null
    },
    {
     "date": "2026-12-18",
     "snow_cm": 0,
-    "precip_mm": 0.0,
+    "precip_mm": 0.1,
     "tmin": -6,
-    "tmax": 3,
+    "tmax": 5,
     "wind_kmh": 14,
     "wind_dir": "SO",
-    "sun_h": 4.0,
+    "sun_h": 2.9,
     "snowline": null
    },
    {
@@ -407,6 +396,17 @@
     "wind_dir": "W",
     "sun_h": 3.3,
     "snowline": null
+   },
+   {
+    "date": "2026-12-22",
+    "snow_cm": 4,
+    "precip_mm": 3.9,
+    "tmin": -10,
+    "tmax": -2,
+    "wind_kmh": 5,
+    "wind_dir": "S",
+    "sun_h": 5.5,
+    "snowline": 1200
    }
   ]
  },
@@ -713,7 +713,7 @@
    "pistes_total": 17
   }
  ],
- "lift_stand": "Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Live, 14.12. 11:31",
+ "lift_stand": "Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Live, 14.12. 11:31",
  "warnings": [
   "Liftstatus nicht abrufbar (Statusseite enthielt keine erkennbaren Bergbahnen)."
  ],
