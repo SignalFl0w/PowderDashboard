@@ -1,5 +1,5 @@
 {
- "generated": "16.12.2026 12:58",
+ "generated": "16.12.2026 14:17",
  "mode": "live",
  "wx_src": "Quelle: MET Norway. Neuschnee aus Niederschlag × Temperatur abgeleitet, Sonne aus Bewölkung geschätzt, Wind als Modellmittel (Böen am Grat deutlich stärker).",
  "days": [
@@ -8,10 +8,10 @@
    "snow_cm": 0,
    "precip_mm": 0.0,
    "tmin": -5,
-   "tmax": 5,
+   "tmax": 4,
    "wind_kmh": 6,
    "wind_dir": "S",
-   "sun_h": 3.7,
+   "sun_h": 1.7,
    "snowline": null,
    "lifts_factor": 1
   },
@@ -93,10 +93,10 @@
     "snow_cm": 0,
     "precip_mm": 0.0,
     "tmin": -5,
-    "tmax": 5,
+    "tmax": 4,
     "wind_kmh": 6,
     "wind_dir": "S",
-    "sun_h": 3.7,
+    "sun_h": 1.7,
     "snowline": null,
     "lifts_factor": 1
    },
@@ -181,7 +181,7 @@
     "tmax": 4,
     "wind_kmh": 6,
     "wind_dir": "SO",
-    "sun_h": 3.7,
+    "sun_h": 1.7,
     "snowline": null
    },
    {
@@ -260,7 +260,7 @@
     "tmax": 6,
     "wind_kmh": 6,
     "wind_dir": "S",
-    "sun_h": 3.7,
+    "sun_h": 1.7,
     "snowline": null
    },
    {
@@ -336,10 +336,10 @@
     "snow_cm": 0,
     "precip_mm": 0.0,
     "tmin": -6,
-    "tmax": 6,
+    "tmax": 5,
     "wind_kmh": 6,
     "wind_dir": "SO",
-    "sun_h": 3.6,
+    "sun_h": 1.7,
     "snowline": null
    },
    {
@@ -713,7 +713,7 @@
    "pistes_total": 17
   }
  ],
- "lift_stand": "Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Live, 14.12. 11:31",
+ "lift_stand": "Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Live, 14.12. 11:31",
  "warnings": [
   "Liftstatus nicht abrufbar (Statusseite enthielt keine erkennbaren Bergbahnen)."
  ],
