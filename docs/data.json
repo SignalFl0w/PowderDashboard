@@ -1,5 +1,5 @@
 {
- "generated": "16.12.2026 16:55",
+ "generated": "16.12.2026 17:57",
  "mode": "live",
  "wx_src": "Quelle: MET Norway. Neuschnee aus Niederschlag × Temperatur abgeleitet, Sonne aus Bewölkung geschätzt, Wind als Modellmittel (Böen am Grat deutlich stärker).",
  "days": [
@@ -8,7 +8,7 @@
    "snow_cm": 0,
    "precip_mm": 0.0,
    "tmin": -4,
-   "tmax": 0,
+   "tmax": -2,
    "wind_kmh": 6,
    "wind_dir": "S",
    "sun_h": 0.0,
@@ -93,7 +93,7 @@
     "snow_cm": 0,
     "precip_mm": 0.0,
     "tmin": -4,
-    "tmax": 0,
+    "tmax": -2,
     "wind_kmh": 6,
     "wind_dir": "S",
     "sun_h": 0.0,
@@ -178,7 +178,7 @@
     "snow_cm": 0,
     "precip_mm": 0.0,
     "tmin": -7,
-    "tmax": 0,
+    "tmax": -2,
     "wind_kmh": 6,
     "wind_dir": "SO",
     "sun_h": 0.0,
@@ -257,7 +257,7 @@
     "snow_cm": 0,
     "precip_mm": 0.0,
     "tmin": -5,
-    "tmax": 1,
+    "tmax": -1,
     "wind_kmh": 6,
     "wind_dir": "S",
     "sun_h": 0.0,
@@ -336,7 +336,7 @@
     "snow_cm": 0,
     "precip_mm": 0.0,
     "tmin": -4,
-    "tmax": 1,
+    "tmax": -1,
     "wind_kmh": 7,
     "wind_dir": "SO",
     "sun_h": 0.0,
@@ -414,12 +414,11 @@
   "DE-BY-12": {
    "name": "Allgäuer Hauptkamm",
    "area": "Oberstdorf, Nebelhorn, Fellhorn",
-   "level": 3,
+   "level": 2,
    "low": 2,
-   "valid": "2026-12-16",
+   "valid": "2026-12-17",
    "ratings": [
-    "Stufe 2 unterhalb 1600 m",
-    "Stufe 3 oberhalb 1600 m"
+    "Stufe 2"
    ],
    "problems": [
     {
@@ -427,34 +426,16 @@
      "aspects": [
       "alle"
      ],
-     "elev": "oberhalb 1600 m"
-    },
-    {
-     "type": "Gleitschnee",
-     "aspects": [
-      "alle"
-     ],
-     "elev": "unterhalb 1600 m"
-    },
-    {
-     "type": "Nassschnee",
-     "aspects": [
-      "SO",
-      "SW",
-      "W",
-      "O",
-      "S"
-     ],
      "elev": ""
     },
     {
      "type": "Altschnee",
      "aspects": [
-      "N",
-      "W",
+      "O",
       "NO",
+      "W",
       "NW",
-      "O"
+      "N"
      ],
      "elev": "oberhalb 1800 m"
     }
@@ -466,7 +447,7 @@
    "area": "Kleinwalsertal, Ifen, Widderstein",
    "level": 3,
    "low": 2,
-   "valid": "2026-12-16",
+   "valid": "2026-12-17",
    "ratings": [
     "Stufe 2 unterhalb 2000 m",
     "Stufe 3 oberhalb 2000 m"
@@ -495,17 +476,16 @@
      "elev": "unterhalb 2200 m"
     }
    ],
-   "tendency": "gleichbleibend"
+   "tendency": "abnehmend"
   },
   "DE-BY-11": {
    "name": "Allgäuer Vorberge",
    "area": "Hörner, Nagelfluhkette, Hochgrat",
-   "level": 3,
+   "level": 2,
    "low": 2,
-   "valid": "2026-12-16",
+   "valid": "2026-12-17",
    "ratings": [
-    "Stufe 2 unterhalb 1600 m",
-    "Stufe 3 oberhalb 1600 m"
+    "Stufe 2"
    ],
    "problems": [
     {
@@ -513,36 +493,7 @@
      "aspects": [
       "alle"
      ],
-     "elev": "oberhalb 1600 m"
-    },
-    {
-     "type": "Gleitschnee",
-     "aspects": [
-      "alle"
-     ],
-     "elev": "unterhalb 1600 m"
-    },
-    {
-     "type": "Nassschnee",
-     "aspects": [
-      "SO",
-      "SW",
-      "W",
-      "O",
-      "S"
-     ],
      "elev": ""
-    },
-    {
-     "type": "Altschnee",
-     "aspects": [
-      "N",
-      "W",
-      "NO",
-      "NW",
-      "O"
-     ],
-     "elev": "oberhalb 1800 m"
     }
    ],
    "tendency": ""
@@ -552,7 +503,7 @@
    "area": "Tannheimer Seite, Lechtal-Rand",
    "level": 3,
    "low": 2,
-   "valid": "2026-12-16",
+   "valid": "2026-12-17",
    "ratings": [
     "Stufe 2 unterhalb 1800 m",
     "Stufe 3 oberhalb 1800 m"
@@ -570,17 +521,18 @@
      "elev": "oberhalb 1800 m"
     },
     {
-     "type": "Triebschnee",
+     "type": "Gleitschnee",
      "aspects": [
-      "NO",
-      "NW",
-      "N",
+      "SO",
+      "W",
+      "SW",
+      "S",
       "O"
      ],
-     "elev": "oberhalb 2200 m"
+     "elev": "unterhalb 2400 m"
     }
    ],
-   "tendency": "gleichbleibend"
+   "tendency": "abnehmend"
   }
  },
  "resorts": [
@@ -713,7 +665,7 @@
    "pistes_total": 17
   }
  ],
- "lift_stand": "Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Live, 14.12. 11:31",
+ "lift_stand": "Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Live, 14.12. 11:31",
  "warnings": [
   "Liftstatus nicht abrufbar (Statusseite enthielt keine erkennbaren Bergbahnen)."
  ],
