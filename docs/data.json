@@ -1,5 +1,5 @@
 {
- "generated": "17.12.2026 14:17",
+ "generated": "17.12.2026 15:14",
  "mode": "live",
  "wx_src": "Quelle: MET Norway. Neuschnee aus Niederschlag × Temperatur abgeleitet, Sonne aus Bewölkung geschätzt, Wind als Modellmittel (Böen am Grat deutlich stärker).",
  "days": [
@@ -8,10 +8,10 @@
    "snow_cm": 0,
    "precip_mm": 0.0,
    "tmin": -9,
-   "tmax": 0,
+   "tmax": -1,
    "wind_kmh": 8,
    "wind_dir": "S",
-   "sun_h": 0.8,
+   "sun_h": 0.4,
    "snowline": null,
    "lifts_factor": 1
   },
@@ -93,10 +93,10 @@
     "snow_cm": 0,
     "precip_mm": 0.0,
     "tmin": -9,
-    "tmax": 0,
+    "tmax": -1,
     "wind_kmh": 8,
     "wind_dir": "S",
-    "sun_h": 0.8,
+    "sun_h": 0.4,
     "snowline": null,
     "lifts_factor": 1
    },
@@ -178,10 +178,10 @@
     "snow_cm": 0,
     "precip_mm": 0.0,
     "tmin": -10,
-    "tmax": 0,
+    "tmax": -1,
     "wind_kmh": 8,
     "wind_dir": "SO",
-    "sun_h": 0.8,
+    "sun_h": 0.4,
     "snowline": null
    },
    {
@@ -257,10 +257,10 @@
     "snow_cm": 0,
     "precip_mm": 0.0,
     "tmin": -8,
-    "tmax": 2,
+    "tmax": 1,
     "wind_kmh": 8,
     "wind_dir": "S",
-    "sun_h": 0.8,
+    "sun_h": 0.4,
     "snowline": null
    },
    {
@@ -336,10 +336,10 @@
     "snow_cm": 0,
     "precip_mm": 0.0,
     "tmin": -6,
-    "tmax": 4,
+    "tmax": 3,
     "wind_kmh": 11,
     "wind_dir": "SO",
-    "sun_h": 0.9,
+    "sun_h": 0.4,
     "snowline": null
    },
    {
@@ -665,7 +665,7 @@
    "pistes_total": 17
   }
  ],
- "lift_stand": "Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Live, 14.12. 11:31",
+ "lift_stand": "Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Live, 14.12. 11:31",
  "warnings": [
   "Liftstatus nicht abrufbar (Statusseite enthielt keine erkennbaren Bergbahnen)."
  ],
