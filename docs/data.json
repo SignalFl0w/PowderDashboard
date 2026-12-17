@@ -1,20 +1,8 @@
 {
- "generated": "17.12.2026 21:55",
+ "generated": "17.12.2026 22:53",
  "mode": "live",
  "wx_src": "Quelle: MET Norway. Neuschnee aus Niederschlag × Temperatur abgeleitet, Sonne aus Bewölkung geschätzt, Wind als Modellmittel (Böen am Grat deutlich stärker).",
  "days": [
-  {
-   "date": "2026-12-17",
-   "snow_cm": 0,
-   "precip_mm": 0.0,
-   "tmin": -9,
-   "tmax": -8,
-   "wind_kmh": 8,
-   "wind_dir": "S",
-   "sun_h": 0.0,
-   "snowline": null,
-   "lifts_factor": 1
-  },
   {
    "date": "2026-12-18",
    "snow_cm": 0,
@@ -74,6 +62,18 @@
    "sun_h": 1.5,
    "snowline": 1000,
    "lifts_factor": 1.0
+  },
+  {
+   "date": "2026-12-23",
+   "snow_cm": 2,
+   "precip_mm": 1.6,
+   "tmin": -10,
+   "tmax": -7,
+   "wind_kmh": 3,
+   "wind_dir": "W",
+   "sun_h": 3.3,
+   "snowline": 800,
+   "lifts_factor": 1.0
   }
  ],
  "history": [
@@ -88,18 +88,6 @@
  ],
  "spots": {
   "Hoher Ifen": [
-   {
-    "date": "2026-12-17",
-    "snow_cm": 0,
-    "precip_mm": 0.0,
-    "tmin": -9,
-    "tmax": -8,
-    "wind_kmh": 8,
-    "wind_dir": "S",
-    "sun_h": 0.0,
-    "snowline": null,
-    "lifts_factor": 1
-   },
    {
     "date": "2026-12-18",
     "snow_cm": 0,
@@ -169,21 +157,22 @@
     "wind_kmh": 3,
     "wind_dir": "W",
     "sun_h": 3.3,
-    "snowline": 800
+    "snowline": 800,
+    "lifts_factor": 1.0
+   },
+   {
+    "date": "2026-12-24",
+    "snow_cm": 1,
+    "precip_mm": 0.6,
+    "tmin": -13,
+    "tmax": -7,
+    "wind_kmh": 8,
+    "wind_dir": "S",
+    "sun_h": 5.8,
+    "snowline": null
    }
   ],
   "Nebelhorn": [
-   {
-    "date": "2026-12-17",
-    "snow_cm": 0,
-    "precip_mm": 0.0,
-    "tmin": -10,
-    "tmax": -9,
-    "wind_kmh": 8,
-    "wind_dir": "SO",
-    "sun_h": 0.0,
-    "snowline": null
-   },
    {
     "date": "2026-12-18",
     "snow_cm": 0,
@@ -249,20 +238,20 @@
     "wind_dir": "W",
     "sun_h": 3.3,
     "snowline": null
+   },
+   {
+    "date": "2026-12-24",
+    "snow_cm": 1,
+    "precip_mm": 0.6,
+    "tmin": -13,
+    "tmax": -7,
+    "wind_kmh": 6,
+    "wind_dir": "S",
+    "sun_h": 5.7,
+    "snowline": null
    }
   ],
   "Fellhorn": [
-   {
-    "date": "2026-12-17",
-    "snow_cm": 0,
-    "precip_mm": 0.0,
-    "tmin": -8,
-    "tmax": -7,
-    "wind_kmh": 8,
-    "wind_dir": "S",
-    "sun_h": 0.0,
-    "snowline": null
-   },
    {
     "date": "2026-12-18",
     "snow_cm": 0,
@@ -328,20 +317,20 @@
     "wind_dir": "W",
     "sun_h": 3.3,
     "snowline": 800
+   },
+   {
+    "date": "2026-12-24",
+    "snow_cm": 1,
+    "precip_mm": 0.6,
+    "tmin": -12,
+    "tmax": -5,
+    "wind_kmh": 7,
+    "wind_dir": "S",
+    "sun_h": 5.3,
+    "snowline": null
    }
   ],
   "Riedberger Horn": [
-   {
-    "date": "2026-12-17",
-    "snow_cm": 0,
-    "precip_mm": 0.0,
-    "tmin": -7,
-    "tmax": -6,
-    "wind_kmh": 10,
-    "wind_dir": "SO",
-    "sun_h": 0.0,
-    "snowline": null
-   },
    {
     "date": "2026-12-18",
     "snow_cm": 0,
@@ -407,6 +396,17 @@
     "wind_dir": "W",
     "sun_h": 1.1,
     "snowline": 700
+   },
+   {
+    "date": "2026-12-24",
+    "snow_cm": 1,
+    "precip_mm": 0.6,
+    "tmin": -9,
+    "tmax": -4,
+    "wind_kmh": 7,
+    "wind_dir": "SW",
+    "sun_h": 4.6,
+    "snowline": null
    }
   ]
  },
@@ -667,7 +667,7 @@
    "pistes_total": 17
   }
  ],
- "lift_stand": "Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Live, 14.12. 11:31",
+ "lift_stand": "Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Live, 14.12. 11:31",
  "warnings": [
   "Liftstatus nicht abrufbar (Statusseite enthielt keine erkennbaren Bergbahnen)."
  ],
