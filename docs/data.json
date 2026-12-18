@@ -1,5 +1,5 @@
 {
- "generated": "18.12.2026 16:52",
+ "generated": "18.12.2026 17:53",
  "mode": "live",
  "wx_src": "Quelle: MET Norway. Neuschnee aus Niederschlag × Temperatur abgeleitet, Sonne aus Bewölkung geschätzt, Wind als Modellmittel (Böen am Grat deutlich stärker).",
  "days": [
@@ -8,7 +8,7 @@
    "snow_cm": 0,
    "precip_mm": 0.0,
    "tmin": -8,
-   "tmax": -3,
+   "tmax": -5,
    "wind_kmh": 9,
    "wind_dir": "S",
    "sun_h": 0.0,
@@ -93,7 +93,7 @@
     "snow_cm": 0,
     "precip_mm": 0.0,
     "tmin": -8,
-    "tmax": -3,
+    "tmax": -5,
     "wind_kmh": 9,
     "wind_dir": "S",
     "sun_h": 0.0,
@@ -178,7 +178,7 @@
     "snow_cm": 0,
     "precip_mm": 0.0,
     "tmin": -10,
-    "tmax": -4,
+    "tmax": -6,
     "wind_kmh": 9,
     "wind_dir": "SO",
     "sun_h": 0.0,
@@ -257,7 +257,7 @@
     "snow_cm": 0,
     "precip_mm": 0.0,
     "tmin": -8,
-    "tmax": -2,
+    "tmax": -4,
     "wind_kmh": 9,
     "wind_dir": "S",
     "sun_h": 0.0,
@@ -336,7 +336,7 @@
     "snow_cm": 0,
     "precip_mm": 0.0,
     "tmin": -6,
-    "tmax": 1,
+    "tmax": -2,
     "wind_kmh": 9,
     "wind_dir": "S",
     "sun_h": 0.0,
@@ -415,10 +415,11 @@
    "name": "Allgäuer Hauptkamm",
    "area": "Oberstdorf, Nebelhorn, Fellhorn",
    "level": 2,
-   "low": 2,
-   "valid": "2026-12-18",
+   "low": 1,
+   "valid": "2026-12-19",
    "ratings": [
-    "Stufe 2"
+    "Stufe 1 unterhalb 1400 m",
+    "Stufe 2 oberhalb 1400 m"
    ],
    "problems": [
     {
@@ -426,18 +427,18 @@
      "aspects": [
       "alle"
      ],
-     "elev": "unterhalb 2200 m"
+     "elev": "oberhalb 1400 m"
     },
     {
      "type": "Altschnee",
      "aspects": [
-      "O",
-      "NO",
-      "W",
+      "N",
       "NW",
-      "N"
+      "O",
+      "W",
+      "NO"
      ],
-     "elev": "oberhalb 1800 m"
+     "elev": "oberhalb 2000 m"
     }
    ],
    "tendency": ""
@@ -447,11 +448,24 @@
    "area": "Kleinwalsertal, Ifen, Widderstein",
    "level": 2,
    "low": 2,
-   "valid": "2026-12-18",
+   "valid": "2026-12-19",
    "ratings": [
     "Stufe 2"
    ],
    "problems": [
+    {
+     "type": "Gleitschnee",
+     "aspects": [
+      "NW",
+      "NO",
+      "SW",
+      "W",
+      "O",
+      "SO",
+      "S"
+     ],
+     "elev": "unterhalb 2200 m"
+    },
     {
      "type": "Altschnee",
      "aspects": [
@@ -462,17 +476,6 @@
       "N"
      ],
      "elev": "oberhalb 1800 m"
-    },
-    {
-     "type": "Gleitschnee",
-     "aspects": [
-      "SW",
-      "W",
-      "O",
-      "SO",
-      "S"
-     ],
-     "elev": "unterhalb 2200 m"
     }
    ],
    "tendency": "gleichbleibend"
@@ -481,20 +484,28 @@
    "name": "Allgäuer Vorberge",
    "area": "Hörner, Nagelfluhkette, Hochgrat",
    "level": 2,
-   "low": 2,
-   "valid": "2026-12-18",
+   "low": 1,
+   "valid": "2026-12-19",
    "ratings": [
-    "Stufe 2"
+    "Stufe 1 unterhalb 1400 m",
+    "Stufe 2 oberhalb 1400 m"
    ],
    "problems": [
     {
      "type": "Gleitschnee",
      "aspects": [
-      "O",
-      "NO",
-      "W",
+      "N",
       "NW",
-      "N"
+      "O",
+      "W",
+      "NO"
+     ],
+     "elev": "oberhalb 1400 m"
+    },
+    {
+     "type": "Nassschnee",
+     "aspects": [
+      "alle"
      ],
      "elev": ""
     }
@@ -506,7 +517,7 @@
    "area": "Tannheimer Seite, Lechtal-Rand",
    "level": 2,
    "low": 2,
-   "valid": "2026-12-18",
+   "valid": "2026-12-19",
    "ratings": [
     "Stufe 2"
    ],
@@ -514,11 +525,7 @@
     {
      "type": "Altschnee",
      "aspects": [
-      "W",
-      "NO",
-      "NW",
-      "N",
-      "O"
+      "alle"
      ],
      "elev": "oberhalb 1800 m"
     },
@@ -667,7 +674,7 @@
    "pistes_total": 17
   }
  ],
- "lift_stand": "Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Live, 14.12. 11:31",
+ "lift_stand": "Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Live, 14.12. 11:31",
  "warnings": [
   "Liftstatus nicht abrufbar (Statusseite enthielt keine erkennbaren Bergbahnen)."
  ],
