@@ -1,5 +1,5 @@
 {
- "generated": "18.12.2026 11:57",
+ "generated": "18.12.2026 12:55",
  "mode": "live",
  "wx_src": "Quelle: MET Norway. Neuschnee aus Niederschlag × Temperatur abgeleitet, Sonne aus Bewölkung geschätzt, Wind als Modellmittel (Böen am Grat deutlich stärker).",
  "days": [
@@ -11,7 +11,7 @@
    "tmax": 1,
    "wind_kmh": 10,
    "wind_dir": "S",
-   "sun_h": 3.0,
+   "sun_h": 2.4,
    "snowline": null,
    "lifts_factor": 1
   },
@@ -41,38 +41,38 @@
   },
   {
    "date": "2026-12-21",
-   "snow_cm": 4,
-   "precip_mm": 4.2,
+   "snow_cm": 8,
+   "precip_mm": 8.4,
    "tmin": -7,
    "tmax": -5,
-   "wind_kmh": 9,
+   "wind_kmh": 4,
    "wind_dir": "SW",
-   "sun_h": 4.1,
-   "snowline": 1200,
+   "sun_h": 0.9,
+   "snowline": 1100,
    "lifts_factor": 1.0
   },
   {
    "date": "2026-12-22",
    "snow_cm": 1,
-   "precip_mm": 0.8,
+   "precip_mm": 0.7,
    "tmin": -15,
    "tmax": -5,
    "wind_kmh": 4,
    "wind_dir": "S",
-   "sun_h": 0.0,
+   "sun_h": 1.2,
    "snowline": null,
    "lifts_factor": 1.0
   },
   {
    "date": "2026-12-23",
    "snow_cm": 1,
-   "precip_mm": 0.7,
-   "tmin": -9,
+   "precip_mm": 1.1,
+   "tmin": -8,
    "tmax": -6,
    "wind_kmh": 4,
-   "wind_dir": "SW",
-   "sun_h": 3.3,
-   "snowline": null,
+   "wind_dir": "NW",
+   "sun_h": 2.1,
+   "snowline": 1000,
    "lifts_factor": 1.0
   }
  ],
@@ -96,7 +96,7 @@
     "tmax": 1,
     "wind_kmh": 10,
     "wind_dir": "S",
-    "sun_h": 3.0,
+    "sun_h": 2.4,
     "snowline": null,
     "lifts_factor": 1
    },
@@ -126,50 +126,50 @@
    },
    {
     "date": "2026-12-21",
-    "snow_cm": 4,
-    "precip_mm": 4.2,
+    "snow_cm": 8,
+    "precip_mm": 8.4,
     "tmin": -7,
     "tmax": -5,
-    "wind_kmh": 9,
+    "wind_kmh": 4,
     "wind_dir": "SW",
-    "sun_h": 4.1,
-    "snowline": 1200,
+    "sun_h": 0.9,
+    "snowline": 1100,
     "lifts_factor": 1.0
    },
    {
     "date": "2026-12-22",
     "snow_cm": 1,
-    "precip_mm": 0.8,
+    "precip_mm": 0.7,
     "tmin": -15,
     "tmax": -5,
     "wind_kmh": 4,
     "wind_dir": "S",
-    "sun_h": 0.0,
+    "sun_h": 1.2,
     "snowline": null,
     "lifts_factor": 1.0
    },
    {
     "date": "2026-12-23",
     "snow_cm": 1,
-    "precip_mm": 0.7,
-    "tmin": -9,
+    "precip_mm": 1.1,
+    "tmin": -8,
     "tmax": -6,
     "wind_kmh": 4,
-    "wind_dir": "SW",
-    "sun_h": 3.3,
-    "snowline": null,
+    "wind_dir": "NW",
+    "sun_h": 2.1,
+    "snowline": 1000,
     "lifts_factor": 1.0
    },
    {
     "date": "2026-12-24",
-    "snow_cm": 0,
-    "precip_mm": 0.1,
-    "tmin": -13,
-    "tmax": -4,
-    "wind_kmh": 6,
+    "snow_cm": 17,
+    "precip_mm": 16.7,
+    "tmin": -17,
+    "tmax": -5,
+    "wind_kmh": 10,
     "wind_dir": "S",
-    "sun_h": 5.7,
-    "snowline": null
+    "sun_h": 3.5,
+    "snowline": 1100
    }
   ],
   "Nebelhorn": [
@@ -179,9 +179,9 @@
     "precip_mm": 0.0,
     "tmin": -10,
     "tmax": 0,
-    "wind_kmh": 13,
+    "wind_kmh": 11,
     "wind_dir": "SO",
-    "sun_h": 3.6,
+    "sun_h": 3.0,
     "snowline": null
    },
    {
@@ -208,47 +208,47 @@
    },
    {
     "date": "2026-12-21",
-    "snow_cm": 3,
-    "precip_mm": 3.3,
+    "snow_cm": 4,
+    "precip_mm": 4.2,
     "tmin": -8,
-    "tmax": -4,
-    "wind_kmh": 6,
-    "wind_dir": "SW",
-    "sun_h": 4.1,
-    "snowline": 1200
+    "tmax": -5,
+    "wind_kmh": 5,
+    "wind_dir": "S",
+    "sun_h": 2.3,
+    "snowline": 1100
    },
    {
     "date": "2026-12-22",
     "snow_cm": 0,
-    "precip_mm": 0.4,
-    "tmin": -16,
+    "precip_mm": 0.2,
+    "tmin": -17,
     "tmax": -4,
     "wind_kmh": 8,
     "wind_dir": "S",
-    "sun_h": 0.0,
+    "sun_h": 0.3,
     "snowline": null
    },
    {
     "date": "2026-12-23",
-    "snow_cm": 0,
-    "precip_mm": 0.4,
-    "tmin": -9,
+    "snow_cm": 1,
+    "precip_mm": 1.1,
+    "tmin": -10,
     "tmax": -6,
-    "wind_kmh": 4,
+    "wind_kmh": 3,
     "wind_dir": "S",
-    "sun_h": 3.5,
-    "snowline": null
+    "sun_h": 2.1,
+    "snowline": 1000
    },
    {
     "date": "2026-12-24",
-    "snow_cm": 0,
-    "precip_mm": 0.1,
-    "tmin": -13,
+    "snow_cm": 15,
+    "precip_mm": 14.9,
+    "tmin": -18,
     "tmax": -4,
-    "wind_kmh": 4,
-    "wind_dir": "S",
-    "sun_h": 6.5,
-    "snowline": null
+    "wind_kmh": 8,
+    "wind_dir": "SW",
+    "sun_h": 3.8,
+    "snowline": 1200
    }
   ],
   "Fellhorn": [
@@ -258,9 +258,9 @@
     "precip_mm": 0.0,
     "tmin": -8,
     "tmax": 2,
-    "wind_kmh": 13,
+    "wind_kmh": 10,
     "wind_dir": "S",
-    "sun_h": 3.3,
+    "sun_h": 2.6,
     "snowline": null
    },
    {
@@ -287,47 +287,47 @@
    },
    {
     "date": "2026-12-21",
-    "snow_cm": 4,
-    "precip_mm": 3.9,
+    "snow_cm": 6,
+    "precip_mm": 6.5,
     "tmin": -5,
     "tmax": -3,
-    "wind_kmh": 7,
+    "wind_kmh": 4,
     "wind_dir": "SW",
-    "sun_h": 4.0,
-    "snowline": 1200
+    "sun_h": 1.7,
+    "snowline": 1100
    },
    {
     "date": "2026-12-22",
-    "snow_cm": 1,
-    "precip_mm": 0.6,
+    "snow_cm": 0,
+    "precip_mm": 0.4,
     "tmin": -15,
     "tmax": -3,
     "wind_kmh": 6,
     "wind_dir": "S",
-    "sun_h": 0.0,
+    "sun_h": 1.0,
     "snowline": null
    },
    {
     "date": "2026-12-23",
-    "snow_cm": 0,
-    "precip_mm": 0.5,
-    "tmin": -7,
+    "snow_cm": 1,
+    "precip_mm": 1.0,
+    "tmin": -8,
     "tmax": -4,
-    "wind_kmh": 3,
-    "wind_dir": "SW",
-    "sun_h": 3.3,
+    "wind_kmh": 4,
+    "wind_dir": "S",
+    "sun_h": 2.1,
     "snowline": null
    },
    {
     "date": "2026-12-24",
-    "snow_cm": 0,
-    "precip_mm": 0.1,
-    "tmin": -12,
-    "tmax": -2,
-    "wind_kmh": 6,
+    "snow_cm": 16,
+    "precip_mm": 16.2,
+    "tmin": -17,
+    "tmax": -3,
+    "wind_kmh": 10,
     "wind_dir": "S",
-    "sun_h": 5.4,
-    "snowline": null
+    "sun_h": 4.0,
+    "snowline": 1200
    }
   ],
   "Riedberger Horn": [
@@ -337,9 +337,9 @@
     "precip_mm": 0.0,
     "tmin": -6,
     "tmax": 5,
-    "wind_kmh": 12,
+    "wind_kmh": 11,
     "wind_dir": "S",
-    "sun_h": 2.3,
+    "sun_h": 1.9,
     "snowline": null
    },
    {
@@ -366,47 +366,47 @@
    },
    {
     "date": "2026-12-21",
-    "snow_cm": 4,
-    "precip_mm": 4.5,
+    "snow_cm": 9,
+    "precip_mm": 9.1,
     "tmin": -4,
-    "tmax": -3,
-    "wind_kmh": 11,
-    "wind_dir": "SW",
-    "sun_h": 3.5,
-    "snowline": 1000
-   },
-   {
-    "date": "2026-12-22",
-    "snow_cm": 1,
-    "precip_mm": 1.0,
-    "tmin": -11,
     "tmax": -3,
     "wind_kmh": 7,
     "wind_dir": "SW",
     "sun_h": 0.0,
+    "snowline": 900
+   },
+   {
+    "date": "2026-12-22",
+    "snow_cm": 1,
+    "precip_mm": 0.6,
+    "tmin": -11,
+    "tmax": -4,
+    "wind_kmh": 6,
+    "wind_dir": "S",
+    "sun_h": 0.4,
     "snowline": null
    },
    {
     "date": "2026-12-23",
-    "snow_cm": 1,
-    "precip_mm": 1.2,
+    "snow_cm": 0,
+    "precip_mm": 0.5,
     "tmin": -5,
     "tmax": -4,
-    "wind_kmh": 5,
+    "wind_kmh": 4,
     "wind_dir": "W",
-    "sun_h": 3.4,
-    "snowline": 900
+    "sun_h": 2.1,
+    "snowline": null
    },
    {
     "date": "2026-12-24",
-    "snow_cm": 0,
-    "precip_mm": 0.2,
-    "tmin": -10,
-    "tmax": -1,
-    "wind_kmh": 5,
+    "snow_cm": 18,
+    "precip_mm": 17.8,
+    "tmin": -12,
+    "tmax": -3,
+    "wind_kmh": 11,
     "wind_dir": "SW",
-    "sun_h": 5.0,
-    "snowline": null
+    "sun_h": 2.8,
+    "snowline": 1000
    }
   ]
  },
@@ -667,7 +667,7 @@
    "pistes_total": 17
   }
  ],
- "lift_stand": "Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Live, 14.12. 11:31",
+ "lift_stand": "Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Live, 14.12. 11:31",
  "warnings": [
   "Liftstatus nicht abrufbar (Statusseite enthielt keine erkennbaren Bergbahnen)."
  ],
