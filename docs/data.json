@@ -1,5 +1,5 @@
 {
- "generated": "19.12.2026 16:48",
+ "generated": "19.12.2026 17:52",
  "mode": "live",
  "wx_src": "Quelle: MET Norway. Neuschnee aus Niederschlag × Temperatur abgeleitet, Sonne aus Bewölkung geschätzt, Wind als Modellmittel (Böen am Grat deutlich stärker).",
  "days": [
@@ -8,7 +8,7 @@
    "snow_cm": 0,
    "precip_mm": 0.0,
    "tmin": -8,
-   "tmax": -2,
+   "tmax": -4,
    "wind_kmh": 11,
    "wind_dir": "S",
    "sun_h": 0.0,
@@ -93,7 +93,7 @@
     "snow_cm": 0,
     "precip_mm": 0.0,
     "tmin": -8,
-    "tmax": -2,
+    "tmax": -4,
     "wind_kmh": 11,
     "wind_dir": "S",
     "sun_h": 0.0,
@@ -178,7 +178,7 @@
     "snow_cm": 0,
     "precip_mm": 0.0,
     "tmin": -8,
-    "tmax": -3,
+    "tmax": -4,
     "wind_kmh": 11,
     "wind_dir": "SO",
     "sun_h": 0.0,
@@ -257,7 +257,7 @@
     "snow_cm": 0,
     "precip_mm": 0.0,
     "tmin": -6,
-    "tmax": 0,
+    "tmax": -3,
     "wind_kmh": 11,
     "wind_dir": "S",
     "sun_h": 0.0,
@@ -336,7 +336,7 @@
     "snow_cm": 0,
     "precip_mm": 0.0,
     "tmin": -6,
-    "tmax": 1,
+    "tmax": -2,
     "wind_kmh": 11,
     "wind_dir": "SO",
     "sun_h": 0.0,
@@ -416,7 +416,7 @@
    "area": "Oberstdorf, Nebelhorn, Fellhorn",
    "level": 2,
    "low": 1,
-   "valid": "2026-12-19",
+   "valid": "2026-12-20",
    "ratings": [
     "Stufe 1 unterhalb 1400 m",
     "Stufe 2 oberhalb 1400 m"
@@ -448,7 +448,7 @@
    "area": "Kleinwalsertal, Ifen, Widderstein",
    "level": 2,
    "low": 2,
-   "valid": "2026-12-19",
+   "valid": "2026-12-20",
    "ratings": [
     "Stufe 2"
    ],
@@ -456,13 +456,7 @@
     {
      "type": "Gleitschnee",
      "aspects": [
-      "NW",
-      "NO",
-      "SW",
-      "W",
-      "O",
-      "SO",
-      "S"
+      "N"
      ],
      "elev": "unterhalb 2200 m"
     },
@@ -475,7 +469,7 @@
       "O",
       "N"
      ],
-     "elev": "oberhalb 1800 m"
+     "elev": "oberhalb 2000 m"
     }
    ],
    "tendency": "gleichbleibend"
@@ -485,7 +479,7 @@
    "area": "Hörner, Nagelfluhkette, Hochgrat",
    "level": 2,
    "low": 1,
-   "valid": "2026-12-19",
+   "valid": "2026-12-20",
    "ratings": [
     "Stufe 1 unterhalb 1400 m",
     "Stufe 2 oberhalb 1400 m"
@@ -494,20 +488,20 @@
     {
      "type": "Gleitschnee",
      "aspects": [
+      "alle"
+     ],
+     "elev": "oberhalb 1400 m"
+    },
+    {
+     "type": "Altschnee",
+     "aspects": [
       "N",
       "NW",
       "O",
       "W",
       "NO"
      ],
-     "elev": "oberhalb 1400 m"
-    },
-    {
-     "type": "Nassschnee",
-     "aspects": [
-      "alle"
-     ],
-     "elev": ""
+     "elev": "oberhalb 2000 m"
     }
    ],
    "tendency": ""
@@ -517,7 +511,7 @@
    "area": "Tannheimer Seite, Lechtal-Rand",
    "level": 2,
    "low": 2,
-   "valid": "2026-12-19",
+   "valid": "2026-12-20",
    "ratings": [
     "Stufe 2"
    ],
@@ -525,18 +519,18 @@
     {
      "type": "Altschnee",
      "aspects": [
-      "alle"
+      "W",
+      "NO",
+      "NW",
+      "N",
+      "O"
      ],
-     "elev": "oberhalb 1800 m"
+     "elev": "oberhalb 2000 m"
     },
     {
      "type": "Gleitschnee",
      "aspects": [
-      "SO",
-      "W",
-      "SW",
-      "S",
-      "O"
+      "alle"
      ],
      "elev": "unterhalb 2400 m"
     }
@@ -674,7 +668,7 @@
    "pistes_total": 17
   }
  ],
- "lift_stand": "Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Live, 14.12. 11:31",
+ "lift_stand": "Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Live, 14.12. 11:31",
  "warnings": [
   "Liftstatus nicht abrufbar (Statusseite enthielt keine erkennbaren Bergbahnen)."
  ],
