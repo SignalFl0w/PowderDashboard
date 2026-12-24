@@ -1,18 +1,18 @@
 {
- "generated": "24.12.2026 12:57",
+ "generated": "24.12.2026 14:20",
  "mode": "live",
  "wx_src": "Quelle: MET Norway. Neuschnee aus Niederschlag × Temperatur abgeleitet, Sonne aus Bewölkung geschätzt, Wind als Modellmittel (Böen am Grat deutlich stärker).",
  "days": [
   {
    "date": "2026-12-24",
    "snow_cm": 4,
-   "precip_mm": 4.0,
+   "precip_mm": 3.6,
    "tmin": -5,
    "tmax": -2,
    "wind_kmh": 21,
    "wind_dir": "SW",
    "sun_h": 0.0,
-   "snowline": 1500,
+   "snowline": 1600,
    "lifts_factor": 1
   },
   {
@@ -20,22 +20,22 @@
    "snow_cm": 22,
    "precip_mm": 21.7,
    "tmin": -6,
-   "tmax": -2,
-   "wind_kmh": 19,
+   "tmax": -3,
+   "wind_kmh": 21,
    "wind_dir": "SW",
-   "sun_h": 1.2,
-   "snowline": 1500,
+   "sun_h": 0.8,
+   "snowline": 1400,
    "lifts_factor": 1.0
   },
   {
    "date": "2026-12-26",
    "snow_cm": 0,
    "precip_mm": 0.0,
-   "tmin": -9,
-   "tmax": 2,
+   "tmin": -10,
+   "tmax": 3,
    "wind_kmh": 8,
    "wind_dir": "S",
-   "sun_h": 7.4,
+   "sun_h": 7.5,
    "snowline": null,
    "lifts_factor": 1.0
   },
@@ -46,8 +46,8 @@
    "tmin": -7,
    "tmax": 0,
    "wind_kmh": 8,
-   "wind_dir": "S",
-   "sun_h": 7.4,
+   "wind_dir": "SW",
+   "sun_h": 5.7,
    "snowline": null,
    "lifts_factor": 1.0
   },
@@ -91,13 +91,13 @@
    {
     "date": "2026-12-24",
     "snow_cm": 4,
-    "precip_mm": 4.0,
+    "precip_mm": 3.6,
     "tmin": -5,
     "tmax": -2,
     "wind_kmh": 21,
     "wind_dir": "SW",
     "sun_h": 0.0,
-    "snowline": 1500,
+    "snowline": 1600,
     "lifts_factor": 1
    },
    {
@@ -105,22 +105,22 @@
     "snow_cm": 22,
     "precip_mm": 21.7,
     "tmin": -6,
-    "tmax": -2,
-    "wind_kmh": 19,
+    "tmax": -3,
+    "wind_kmh": 21,
     "wind_dir": "SW",
-    "sun_h": 1.2,
-    "snowline": 1500,
+    "sun_h": 0.8,
+    "snowline": 1400,
     "lifts_factor": 1.0
    },
    {
     "date": "2026-12-26",
     "snow_cm": 0,
     "precip_mm": 0.0,
-    "tmin": -9,
-    "tmax": 2,
+    "tmin": -10,
+    "tmax": 3,
     "wind_kmh": 8,
     "wind_dir": "S",
-    "sun_h": 7.4,
+    "sun_h": 7.5,
     "snowline": null,
     "lifts_factor": 1.0
    },
@@ -131,8 +131,8 @@
     "tmin": -7,
     "tmax": 0,
     "wind_kmh": 8,
-    "wind_dir": "S",
-    "sun_h": 7.4,
+    "wind_dir": "SW",
+    "sun_h": 5.7,
     "snowline": null,
     "lifts_factor": 1.0
    },
@@ -175,32 +175,32 @@
   "Nebelhorn": [
    {
     "date": "2026-12-24",
-    "snow_cm": 6,
-    "precip_mm": 5.5,
+    "snow_cm": 4,
+    "precip_mm": 3.6,
     "tmin": -5,
     "tmax": -3,
-    "wind_kmh": 17,
+    "wind_kmh": 19,
     "wind_dir": "W",
     "sun_h": 0.0,
     "snowline": 1400
    },
    {
     "date": "2026-12-25",
-    "snow_cm": 23,
-    "precip_mm": 22.5,
+    "snow_cm": 24,
+    "precip_mm": 23.7,
     "tmin": -5,
     "tmax": -3,
-    "wind_kmh": 15,
+    "wind_kmh": 21,
     "wind_dir": "SW",
-    "sun_h": 1.0,
-    "snowline": 1500
+    "sun_h": 0.5,
+    "snowline": 1400
    },
    {
     "date": "2026-12-26",
     "snow_cm": 0,
     "precip_mm": 0.0,
-    "tmin": -9,
-    "tmax": 2,
+    "tmin": -10,
+    "tmax": 3,
     "wind_kmh": 8,
     "wind_dir": "S",
     "sun_h": 7.2,
@@ -213,8 +213,8 @@
     "tmin": -8,
     "tmax": 1,
     "wind_kmh": 8,
-    "wind_dir": "SO",
-    "sun_h": 7.8,
+    "wind_dir": "S",
+    "sun_h": 6.2,
     "snowline": null
    },
    {
@@ -254,35 +254,35 @@
   "Fellhorn": [
    {
     "date": "2026-12-24",
-    "snow_cm": 6,
-    "precip_mm": 6.1,
+    "snow_cm": 4,
+    "precip_mm": 4.0,
     "tmin": -3,
     "tmax": -1,
-    "wind_kmh": 20,
+    "wind_kmh": 21,
     "wind_dir": "W",
     "sun_h": 0.0,
-    "snowline": 1400
+    "snowline": 1500
    },
    {
     "date": "2026-12-25",
-    "snow_cm": 22,
-    "precip_mm": 22.3,
+    "snow_cm": 23,
+    "precip_mm": 22.8,
     "tmin": -4,
     "tmax": -1,
-    "wind_kmh": 18,
+    "wind_kmh": 21,
     "wind_dir": "SW",
-    "sun_h": 0.8,
-    "snowline": 1500
+    "sun_h": 0.6,
+    "snowline": 1400
    },
    {
     "date": "2026-12-26",
     "snow_cm": 0,
     "precip_mm": 0.0,
-    "tmin": -8,
+    "tmin": -10,
     "tmax": 4,
     "wind_kmh": 8,
     "wind_dir": "S",
-    "sun_h": 7.1,
+    "sun_h": 7.3,
     "snowline": null
    },
    {
@@ -293,7 +293,7 @@
     "tmax": 2,
     "wind_kmh": 8,
     "wind_dir": "S",
-    "sun_h": 7.6,
+    "sun_h": 5.9,
     "snowline": null
    },
    {
@@ -333,35 +333,35 @@
   "Riedberger Horn": [
    {
     "date": "2026-12-24",
-    "snow_cm": 7,
-    "precip_mm": 6.5,
-    "tmin": -2,
+    "snow_cm": 9,
+    "precip_mm": 9.1,
+    "tmin": -3,
     "tmax": 0,
-    "wind_kmh": 24,
+    "wind_kmh": 26,
     "wind_dir": "W",
-    "sun_h": 0.1,
+    "sun_h": 0.0,
     "snowline": 1400
    },
    {
     "date": "2026-12-25",
     "snow_cm": 19,
-    "precip_mm": 19.5,
-    "tmin": -3,
+    "precip_mm": 19.1,
+    "tmin": -4,
     "tmax": 0,
-    "wind_kmh": 24,
+    "wind_kmh": 23,
     "wind_dir": "SW",
-    "sun_h": 1.2,
-    "snowline": 1500
+    "sun_h": 0.4,
+    "snowline": 1400
    },
    {
     "date": "2026-12-26",
     "snow_cm": 0,
     "precip_mm": 0.0,
-    "tmin": -6,
-    "tmax": 4,
+    "tmin": -7,
+    "tmax": 5,
     "wind_kmh": 9,
     "wind_dir": "S",
-    "sun_h": 7.2,
+    "sun_h": 7.4,
     "snowline": null
    },
    {
@@ -370,9 +370,9 @@
     "precip_mm": 0.0,
     "tmin": -5,
     "tmax": 2,
-    "wind_kmh": 8,
+    "wind_kmh": 13,
     "wind_dir": "S",
-    "sun_h": 7.1,
+    "sun_h": 5.2,
     "snowline": null
    },
    {
@@ -670,7 +670,7 @@
    "pistes_total": 17
   }
  ],
- "lift_stand": "Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Live, 14.12. 11:31",
+ "lift_stand": "Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Statusseite nicht lesbar, letzter Stand: Live, 14.12. 11:31",
  "warnings": [
   "Liftstatus nicht abrufbar (Statusseite enthielt keine erkennbaren Bergbahnen)."
  ],
